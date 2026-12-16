@@ -10,3 +10,9 @@ graph/scratch/
 .tools/
 *.zip
 logs/epyc/
+
+# Scratch output of the reference programs
+Certificates/Reference/global/regenerated/
+Certificates/Reference/zonal/regenerated/
+Certificates/Reference/graph/scratch/
+Certificates/Reference/logs/epyc/

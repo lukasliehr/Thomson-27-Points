@@ -1,0 +1,4 @@
+*.pdf binary
+*.npz binary
+*.zlib binary
+*.svg text eol=lf
