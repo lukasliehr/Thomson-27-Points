@@ -1,0 +1,751 @@
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/gap_check.py 900
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+Cutoff 0.900, d in [0.865, 0.880], margin 0.0037444
+Cutoff 0.900, d in [0.880, 0.920], margin 0.0038988
+Cutoff 0.900, d in [0.920, 1.000], margin 0.0022953
+Cutoff 0.900, d in [1.000, 1.080], margin 0.0032466
+Cutoff 0.900, d in [1.080, 1.120], margin 0.0019732
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/counts.py
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+At least 59 pairs have chord < 0.890. LP gives 58.795029.
+At least 60 pairs have chord < 0.900. LP gives 59.833084.
+At least 64 pairs have chord < 0.950. LP gives 63.481641.
+At least 70 pairs have chord < 1.120. LP gives 69.690622.
+At most 7 pairs have chord <= 0.600. LP gives 7.167826.
+At most 12 pairs have chord <= 0.625. LP gives 12.241887.
+At most 21 pairs have chord <= 0.650. LP gives 21.954874.
+At most 39 pairs have chord <= 0.675. LP gives 39.987652.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_cap.py
+Cap OK: 21+28 Bernstein leaves. Empty cap at 829/1000 implies E > 287.30367.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_edge.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Forced hull edges through d=0.8590, margin 0.1740262
+Forced hull edges through d=0.8960, margin 0.0066592
+Forced hull edges through d=0.9000, margin 0.0120215
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_sector.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+No empty contact semicircle. E > 287.302616 for an empty sector, 35 leaves, margin 0.00867009.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_degree.py
+Excluded degree >= 8, E >= 287.30758407 (rounded), 35 leaves.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B fan/check_three.py
+Valence three excluded. 249 Bernstein leaves. The hypothetical fan would give E > 287.30545.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B fan/check_triangle.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+slab 0.829 0.834 leaves 51 1
+slab 0.834 0.839 leaves 62 1
+slab 0.839 0.844 leaves 64 1
+slab 0.844 0.849 leaves 63 1
+slab 0.849 0.8545 leaves 63 1
+No such triangle. 308 Bernstein leaves. 0.5489568710327148 s
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/geometry.py
+Possible inner point requires d in 1.056 1.414
+Inner to any common point, dot >= 0.5406077 or distance <= 0.9585325242264865
+PASS geometry in 10.1 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B polygons/support.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+cap 0.829 0.832 leaves (456, 19) upper [0. 0. 0. 0. 0. 0. 0. 0.] s 0.64
+cap 0.832 0.835 leaves (395, 18) upper [0. 0. 0. 0. 0. 0. 0. 0.] s 0.55
+cap 0.835 0.837 leaves (350, 21) upper [0. 0. 0. 0. 0. 0. 0. 0.] s 0.53
+cap 0.837 0.838 leaves (335, 18) upper [0. 0. 0. 0. 0. 0. 0. 0.] s 0.53
+cap 0.838 0.839 leaves (391, 22) upper [0. 0. 0. 0. 0. 0. 0. 0.] s 0.55
+cap 0.839 0.84 leaves (444, 19) upper [0. 0. 0. 0. 0. 0. 0. 0.] s 0.75
+cap 2371 leaves, upper bounds in units of 10^-8 [0 0 0 0 0 0 0 0]
+two 0.84 0.845 leaves (356, 16) upper [0.63264661 2.5896641  3.6767133  8.34555432 0.56203193 0.56203193
+ 0.55190925 0.63264661] s 0.72
+two 0.845 0.8475 leaves (392, 20) upper [0.64172507 2.5256765  3.68030715 8.23630448 0.56560549 0.562135
+ 0.51239765 0.64172507] s 0.71
+two 0.8475 0.85 leaves (428, 23) upper [0.65910019 2.49465108 3.71909804 8.20277847 0.58446103 0.57079675
+ 0.45694969 0.65910019] s 0.69
+two 0.85 0.8525 leaves (638, 28) upper [0.66882087 2.46109358 3.72807198 8.1368669  0.5923332  0.57553739
+ 0.40369516 0.66882087] s 0.73
+two 0.8525 0.855 leaves (626, 26) upper [0.67452923 2.42811953 3.73009495 8.08857743 0.59632145 0.57981798
+ 0.34668458 0.67452923] s 0.78
+two 0.855 0.8575 leaves (509, 26) upper [0.67643704 2.39379675 3.71264113 8.01734504 0.59983115 0.58081519
+ 0.         0.67643704] s 0.71
+two 0.8575 0.86 leaves (779, 30) upper [0.67782111 2.35953989 3.6905307  7.94356196 0.59968182 0.53913181
+ 0.         0.67782111] s 0.76
+two 0.86 0.8615 leaves (869, 29) upper [0.67775239 2.32445841 3.65702031 7.86719888 0.59888936 0.48567522
+ 0.         0.67775239] s 0.83
+two 0.8615 0.863 leaves (1365, 31) upper [0.67738096 2.30344552 3.64490539 7.82188976 0.59924705 0.4556575
+ 0.         0.67738096] s 0.96
+two 0.863 0.8645 leaves (2189, 31) upper [0.67775571 2.28259219 3.6257474  7.78727305 0.6008327  0.42628013
+ 0.         0.67775571] s 1.08
+two 0.8645 0.866 leaves (2904, 36) upper [0.67667748 2.26169467 3.60469816 7.73956692 0.60230459 0.39154923
+ 0.         0.67667748] s 1.23
+two 0.866 0.86645 leaves (2247, 31) upper [0.67432802 2.24007099 3.58201945 7.70248058 0.60225042 0.35785922
+ 0.         0.67432802] s 1.2
+two 13302 leaves, upper bounds in units of 10^-8 [ 67782111 258966410 373009495 834555432  60230459  58081519  55190925
+  67782111]
+one 0.86645 0.868 leaves (4982, 31) upper [0.68179904 2.23873248 3.59394767 7.77971748 0.61669191 0.35088906
+ 0.         0.68179904] s 1.77
+one 0.868 0.8696 leaves (7133, 35) upper [0.68273658 2.21707884 3.57640062 7.75925396 0.58639161 0.
+ 0.         0.68273658] s 2.15
+one 12115 leaves, upper bounds in units of 10^-8 [ 68273658 223873248 359394767 777971748  61669191  35088906         0
+  68273658]
+PASS. Height, weighted chord sums, and restrictions on long edges.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B links/check_pair.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+tri [0.581, 0.611], margin 0.139317.
+tri [0.611, 0.641], margin 0.088258.
+tri [0.641, 0.671], margin 0.052569.
+tri [0.671, 0.701], margin 0.048916.
+tri [0.701, 0.741], margin 0.050437.
+tri [0.741, 0.781], margin 0.084956.
+tri [0.781, 0.841], margin 0.116777.
+tri [0.841, 0.900], margin 0.195776.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B links/check_radial.py
+7 2 leaves 7574 lower [287.3093560710922661204917675 +/- 3.87e-26]
+6 4 leaves 638 lower [287.4075699516985014441731075 +/- 4.02e-26]
+
+Running $HOME/Desktop/N27/.venv/bin/python -B defects/replay.py
+zone_b leaves 184 removed 6616 vectors left 3430 seconds 0.247
+zone_i leaves 171 removed 1428 vectors left 2002 seconds 0.248
+count_0_0_0_0_1 leaves 230 removed 12 vectors left 1990 seconds 0.25
+count_3_1_0_0_2 leaves 262 removed 818 vectors left 1172 seconds 0.253
+count_6_2_0_0_5 leaves 256 removed 13 vectors left 1159 seconds 0.25
+zone_w37a leaves 188 removed 3 vectors left 1156 seconds 0.239
+mixed_l61 leaves 154292 removed 3 vectors left 1153 seconds 1.254
+mixed_w7 leaves 129154 removed 12 vectors left 1141 seconds 0.986
+mixed_h1 leaves 115277 removed 148 vectors left 993 seconds 0.94
+mixed_h2 leaves 116658 removed 6 vectors left 987 seconds 0.872
+mixed_h5 leaves 121556 removed 5 vectors left 982 seconds 0.978
+mixed_h6 leaves 77670 removed 62 vectors left 920 seconds 0.725
+tri_b leaves 40452 removed 0 vectors left 920 seconds 0.275
+tri_c leaves 28515 removed 1 vectors left 919 seconds 0.203
+tri_d leaves 35549 removed 0 vectors left 919 seconds 0.237
+odd_03 leaves 25018 removed 1 vectors left 918 seconds 0.199
+odd_13 leaves 41626 removed 1 vectors left 917 seconds 0.293
+odd_22 leaves 47968 removed 1 vectors left 916 seconds 0.335
+odd_31 leaves 46697 removed 1 vectors left 915 seconds 0.358
+All degree vectors 10046 remaining 915
+mixed_p4 leaves 166196 minimum surplus for p>=4 / 1e-9 5223189 seconds 1.634
+Allowed degree and face counts 2987
+m vectors n3 n4 n7 exceptional_total weighted1 weighted2 p
+62 10 3 14 0 14 14 28 3
+63 21 3 14 1 14 14 29 3
+64 36 3 14 1 14 14 29 3
+65 54 3 14 2 14 14 30 3
+66 73 3 14 2 14 14 30 3
+67 91 3 14 3 14 14 31 3
+68 105 3 13 3 13 14 31 3
+69 111 3 12 3 12 14 31 3
+70 111 3 11 4 11 14 31 2
+71 107 3 9 4 9 14 31 2
+72 96 3 8 4 8 14 31 1
+73 55 1 7 4 7 13 30 1
+74 36 1 6 3 6 10 23 0
+75 9 0 3 2 3 5 12 0
+Triangular vectors [(0, 0, 12, 15, 0), (0, 0, 13, 13, 1), (0, 0, 14, 11, 2), (0, 1, 10, 16, 0), (0, 1, 11, 14, 1), (0, 1, 12, 12, 2), (0, 2, 8, 17, 0), (0, 2, 9, 15, 1), (0, 3, 6, 18, 0)]
+Minimum surplus / 1e-9 14365
+Seconds 10.851
+
+Running $HOME/Desktop/N27/.venv/bin/python -B links/profiles.py
+2925 degree/face profiles after the link inequalities.
+Single quad 22 with (n4,n7) [(0, 0), (0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (1, 3), (2, 0), (2, 1), (2, 2), (2, 3), (3, 0), (3, 1), (3, 2), (3, 3), (4, 0), (4, 1), (4, 2), (5, 0), (5, 1), (6, 0)]
+Triangular 9 with (n4,n7) [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (3, 0)]
+PASS strengthened in 32.7 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B local/verify.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Chord derivative bound, degrees (9,5), 18 rectangles.
+PASS  Tangent curvature > 0.35759 perpendicular to the rotation orbit.
+PASS  E(Y) > E(X) + 0.003 G for 0 < G <= 0.14.
+PASS  Stationarity excludes 0 < G <= 0.072.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B local/projection.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  T <= 0.01 and E(Y) <= E(X) imply D < 1/8.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B local/competitor.py
+PASS  Chord derivative bound, degrees (9,5), 21 rectangles.
+Checking center 29
+PASS  E = [287.3095304368 +/- 2.47e-11], gradient norm < 1e-10, negative directions 1.
+PASS  E(Y) > 287.30267 for G_Z(Y) <= 0.2400.
+Checking center 209
+PASS  E = [287.3096117594 +/- 2.65e-11], gradient norm < 1e-10, negative directions 2.
+PASS  E(Y) > 287.30267 for G_Z(Y) <= 0.2500.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B equilibrium/check.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Chord bounds, basis and polynomial correction. Testing matrix.
+PASS  Gram growth slopes 0.003, 0.002 and 0.00001 through 0.36, 0.50 and 0.65.
+PASS  Center 161 with D <= 0.2700, G <= 0.6500.
+PASS  E = [287.3096117594 +/- 2.65e-11], gradient norm < 1e-10, negative directions 2.
+PASS  Chord bounds, basis and polynomial correction. Testing matrix.
+PASS  Center 209 with D <= 0.2600, G <= 0.6050.
+PASS  E = [287.3095304368 +/- 2.47e-11], gradient norm < 1e-10, negative directions 1.
+PASS  Chord bounds, basis and polynomial correction. Testing matrix.
+PASS  Center 29 with D <= 0.2450, G <= 0.5370.
+PASS local in 145.2 seconds
+
+Running g++ -std=c++20 -O3 census/cover.cpp -o /tmp/tmpdj_2_euq/cover
+
+Running /tmp/tmpdj_2_euq/cover graph/h6.txt
+root codes 27462
+nodes 1392854 leaves 27462 matched 271
+
+Running /tmp/tmpdj_2_euq/cover degree4 /tmp/tmpdj_2_euq/degree4.codes
+degree4 nodes 622558 leaves 10994 codes 1416
+
+Running /tmp/tmpdj_2_euq/cover degree7 /tmp/tmpdj_2_euq/degree7.codes
+degree7 nodes 2412403 leaves 38297 codes 2784
+
+Running /tmp/tmpdj_2_euq/cover face4 /tmp/tmpdj_2_euq/face4.codes
+face4 nodes 5402873 leaves 64146 codes 8107
+
+Running /tmp/tmpdj_2_euq/cover face5 /tmp/tmpdj_2_euq/face5.codes
+face5 nodes 5112625 leaves 12870 codes 1311
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/reuse.py /tmp/tmpdj_2_euq
+degree4 343 excluded of 1416
+degree7 342 excluded of 2784
+face4 1300 excluded of 8107
+face5 0 excluded of 1311
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/pentagon.py /tmp/tmpdj_2_euq
+Single pentagon, all degrees 5 and 6: 1300 excluded of 1311 using 1088 sets of factors
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/fans.py /tmp/tmpdj_2_euq
+Pentagon 72 minimum fan surplus 0.0089925914692823
+Pentagon 99 minimum fan surplus 0.009686924012762539
+Pentagon 100 minimum fan surplus 0.013281585606249533
+Pentagon 103 minimum fan surplus 0.0050718968144337125
+Pentagon 107 minimum fan surplus 0.005086925956019401
+Pentagon 110 minimum fan surplus 0.0019482863038754788
+Pentagon 185 minimum fan surplus 0.010480806862735328
+Pentagon 186 minimum fan surplus 0.005901066761166416
+Pentagon 187 minimum fan surplus 0.004175189818270952
+Pentagon 189 minimum fan surplus 0.001160380145480012
+Pentagon 285 minimum fan surplus 0.0034344421414945737
+Every single pentagon case with all contact degrees 5 and 6 is excluded.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_exclusions.py ordinary
+Remaining graph IDs [4, 7, 27, 32, 39, 46, 81, 82, 112, 122, 150, 159, 161, 178, 209, 244, 245]
+ordinary graph cells excluded 254 of 271
+Minimum surplus in units of 10^-9, rounded down 122141
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_split.py
+Row 4 8 14 side 0 lower surplus 439669 nanounits
+Row 4 8 14 side 1 lower surplus 948125 nanounits
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/deletions.py
+single deletions ruled out: 11795 of 20325, all 75 ruled out for 4 graphs
+PASS graph in 55.2 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B families/replay.py --jobs 12
+Tools and tables 20.79 seconds
+1 0 nodes 288306 leaves 5593 outputs 1416
+10 pass1 n 1416 excluded 1239 left 177 time 1.467 fit 1.391 check 0.071 cpu 17.079
+10 pass2 n 177 excluded 160 left 17 time 0.813 fit 0.797 check 0.013 cpu 9.123
+10 pass3 n 17 excluded 15 left 2 time 0.366 fit 0.353 check 0.01 cpu 2.509
+10 pass4 n 2 excluded 0 left 2 time 1.117 fit 1.098 check 0.017 cpu 1.255
+Profile 10 of 1416 codes 2 need fixed factors
+0 1 nodes 2355330 leaves 18358 outputs 2784
+01 pass1 n 2784 excluded 2460 left 324 time 2.586 fit 2.445 check 0.132 cpu 29.808
+01 pass2 n 324 excluded 296 left 28 time 1.383 fit 1.354 check 0.027 cpu 16.01
+01 pass3 n 28 excluded 28 left 0 time 0.478 fit 0.462 check 0.014 cpu 4.154
+Profile 01 of 2784 codes 0 need fixed factors
+2 0 nodes 776867 leaves 23944 outputs 3107
+20 pass1 n 3107 excluded 3069 left 38 time 2.072 fit 1.919 check 0.144 cpu 24.4
+20 pass2 n 38 excluded 38 left 0 time 0.17 fit 0.162 check 0.006 cpu 1.592
+Profile 20 of 3107 codes 0 need fixed factors
+3 0 nodes 910475 leaves 35935 outputs 2796
+30 pass1 n 2796 excluded 2796 left 0 time 1.601 fit 1.456 check 0.128 cpu 18.763
+Profile 30 of 2796 codes 0 need fixed factors
+0 2 nodes 24353335 leaves 164676 outputs 12767
+02 pass1 n 8192 excluded 8174 left 18 time 4.611 fit 4.215 check 0.368 cpu 53.986
+02 pass1 n 12767 excluded 12681 left 86 time 7.926 fit 7.3 check 0.573 cpu 92.573
+02 pass2 n 86 excluded 86 left 0 time 0.328 fit 0.317 check 0.009 cpu 3.561
+Profile 02 of 12767 codes 0 need fixed factors
+1 1 nodes 8096615 leaves 74045 outputs 24816
+11 pass1 n 8192 excluded 7746 left 446 time 7.23 fit 6.84 check 0.366 cpu 85.132
+11 pass1 n 16384 excluded 15937 left 447 time 12.48 fit 11.681 check 0.754 cpu 146.744
+11 pass1 n 24576 excluded 24129 left 447 time 16.389 fit 15.164 check 1.148 cpu 192.548
+11 pass1 n 24816 excluded 24369 left 447 time 16.487 fit 15.244 check 1.162 cpu 193.529
+11 pass2 n 447 excluded 435 left 12 time 1.625 fit 1.594 check 0.027 cpu 19.17
+11 pass3 n 12 excluded 11 left 1 time 0.433 fit 0.424 check 0.007 cpu 1.996
+11 pass4 n 1 excluded 0 left 1 time 0.582 fit 0.57 check 0.01 cpu 0.699
+Profile 11 of 24816 codes 1 need fixed factors
+2 1 nodes 29278015 leaves 504803 outputs 78787
+21 pass1 n 8192 excluded 8120 left 72 time 6.322 fit 5.898 check 0.401 cpu 74.109
+21 pass1 n 16384 excluded 16312 left 72 time 12.862 fit 11.66 check 1.158 cpu 144.019
+21 pass1 n 24576 excluded 24504 left 72 time 17.999 fit 16.391 check 1.527 cpu 202.259
+21 pass1 n 32768 excluded 32696 left 72 time 22.533 fit 20.527 check 1.905 cpu 255.499
+21 pass1 n 40960 excluded 40888 left 72 time 26.54 fit 24.139 check 2.275 cpu 302.693
+21 pass1 n 49152 excluded 49080 left 72 time 30.434 fit 27.615 check 2.659 cpu 348.256
+21 pass1 n 57344 excluded 57272 left 72 time 34.288 fit 31.051 check 3.042 cpu 393.102
+21 pass1 n 65536 excluded 65464 left 72 time 38.183 fit 34.533 check 3.423 cpu 438.783
+21 pass1 n 73728 excluded 73656 left 72 time 41.672 fit 37.603 check 3.807 cpu 479.578
+21 pass1 n 78787 excluded 78715 left 72 time 43.42 fit 39.096 check 4.039 cpu 499.91
+21 pass2 n 72 excluded 72 left 0 time 0.272 fit 0.257 check 0.013 cpu 2.917
+Profile 21 of 78787 codes 0 need fixed factors
+1 2 nodes 54441139 leaves 424119 outputs 164566
+12 pass1 n 8192 excluded 8154 left 38 time 7.234 fit 6.684 check 0.525 cpu 69.696
+12 pass1 n 16384 excluded 16346 left 38 time 12.368 fit 11.376 check 0.93 cpu 128.625
+12 pass1 n 24576 excluded 24538 left 38 time 16.887 fit 15.478 check 1.312 cpu 181.301
+12 pass1 n 32768 excluded 32699 left 69 time 24.825 fit 22.245 check 2.448 cpu 254.083
+12 pass1 n 40960 excluded 40891 left 69 time 33.613 fit 29.755 check 3.687 cpu 316.499
+12 pass1 n 49152 excluded 49083 left 69 time 42.448 fit 37.467 check 4.772 cpu 383.021
+12 pass1 n 57344 excluded 57275 left 69 time 51.055 fit 45.131 check 5.678 cpu 450.168
+12 pass1 n 65536 excluded 65467 left 69 time 57.396 fit 50.612 check 6.501 cpu 508.494
+12 pass1 n 73728 excluded 73659 left 69 time 63.157 fit 55.4 check 7.437 cpu 561.269
+12 pass1 n 81920 excluded 81851 left 69 time 69.025 fit 60.446 check 8.233 cpu 613.529
+12 pass1 n 90112 excluded 90043 left 69 time 73.722 fit 64.716 check 8.634 cpu 664.508
+12 pass1 n 98304 excluded 98235 left 69 time 77.638 fit 68.231 check 9.01 cpu 710.52
+12 pass1 n 106496 excluded 106427 left 69 time 81.412 fit 71.599 check 9.383 cpu 754.742
+12 pass1 n 114688 excluded 114619 left 69 time 85.317 fit 75.106 check 9.76 cpu 800.774
+12 pass1 n 122880 excluded 122811 left 69 time 89.03 fit 78.31 check 10.248 cpu 842.643
+12 pass1 n 131072 excluded 131003 left 69 time 93.229 fit 82.092 check 10.631 cpu 891.789
+12 pass1 n 139264 excluded 139195 left 69 time 96.938 fit 85.382 check 11.016 cpu 934.977
+12 pass1 n 147456 excluded 147387 left 69 time 101.1 fit 88.846 check 11.679 cpu 981.066
+12 pass1 n 155648 excluded 155579 left 69 time 105.153 fit 92.107 check 12.443 cpu 1021.29
+12 pass1 n 163840 excluded 163771 left 69 time 109.114 fit 95.286 check 13.2 cpu 1059.498
+12 pass1 n 164566 excluded 164497 left 69 time 109.436 fit 95.513 check 13.291 cpu 1062.266
+12 pass2 n 69 excluded 69 left 0 time 0.355 fit 0.323 check 0.03 cpu 3.053
+Profile 12 of 164566 codes 0 need fixed factors
+Testing fixed final factors
+EbcdeGcaefghGabhijdGac 800 certified surplus [0.001070041090475154, 0.006869646531578786]
+EbcdeGcaefghGabhijdGac 840 certified surplus [0.00047365154167205797, 0.0019010341463869312]
+EbcdeGcaefghGabhijdGac 0 certified surplus [0.0006183872596656323]
+PASS: all 291039 triangular codes with exceptional degrees excluded.
+End-to-end wall 238.52 s. Child CPU 2051.14 s.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B angular/replay.py
+7 margin 0.04953743944438258 leaves 311900
+27 margin 0.04080826976780743 leaves 304970
+32 margin 0.06372059916172639 leaves 304480
+39 margin 0.012198517560272647 leaves 313321
+46 margin 0.008372413061481756 leaves 320993
+81 margin 0.007560668297455122 leaves 301827
+112 margin 0.026579012712693334 leaves 312467
+122 margin 0.052554715867329405 leaves 303899
+150 margin 0.049799425037382376 leaves 300168
+159 margin 0.04573836259414217 leaves 301701
+178 margin 0.02656481717534375 leaves 309919
+244 margin 0.019967027236252287 leaves 313300
+245 margin 0.012535079116240855 leaves 311606
+82 margin 0.0008418895143195703 leaves 699413
+Mask 15 209 margin 0.0002624446638687719 leaves 715270
+Mask 63 209 margin 0.0003576586943712869 leaves 654298
+Mask 31 209 margin 0.000686560062429901 leaves 690354
+Mask 7 209 margin 0.000883890227251909 leaves 723707
+Mask 27 209 margin 0.0008703115085514324 leaves 715319
+Mask 6 209 margin 0.0013813209999955565 leaves 706693
+Mask 23 209 margin 0.0014682922492489665 leaves 683552
+Mask 13 209 margin 0.0015915017592685534 leaves 706094
+Mask 30 209 margin 0.0016963715807633136 leaves 688272
+Mask 3 209 margin 0.0018648769386999178 leaves 728654
+Mask 19 209 margin 0.0020967990673695764 leaves 705252
+Mask 5 209 margin 0.0024921691408415353 leaves 700930
+Mask 21 209 margin 0.0026708532064980317 leaves 695411
+Mask 1 209 margin 0.002700916382379359 leaves 738290
+Mask 12 209 margin 0.002807470920674762 leaves 728794
+Mask 0 209 margin 0.0031386328208992385 leaves 734645
+PASS: with the ordinary exclusions and row 4, only 161 remains for triangular 5/6 maps.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B equilibrium/outer.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+Graph 161 Gram ceiling < 7.37742
+Graph 209 Gram ceiling < 7.72629
+
+Running $HOME/Desktop/N27/.venv/bin/python -B angular/inner.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+161 margin -0.05819448843487655 leaves 1134932
+161: Gram upper bound [3.8796327378251033079282636563484717693334723973202515352921358932375168700588927750052483367457317118904848658924781163145727688546599177573095093401 +/- 3.24e-149]
+PASS triangular in 395.4 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B quadrangle/replay.py 12
+face4 nodes 5402873 leaves 64146 codes 8107
+quad pass1 n 8107 excluded 5834 left 2273 time 14.722 fit 13.627 check 1.056 cpu 123.04
+quad pass2 n 2273 excluded 1649 left 624 time 15.261 fit 14.885 check 0.36 cpu 136.309
+quad pass3 n 624 excluded 451 left 173 time 12.776 fit 12.427 check 0.343 cpu 119.007
+quad pass4 n 173 excluded 36 left 137 time 12.702 fit 12.485 check 0.214 cpu 130.818
+After ordinary bounds 137 codes. Wall 82.411 child CPU 543.888
+quad 0/0 margin 0.06827297541476385 leaves 568345
+quad 22/1 margin 0.00912907979390238 leaves 790623
+quad 0/1 margin 0.05505464406153351 leaves 614503
+quad 2/0 margin 0.051411900967729574 leaves 568583
+quad 3/0 margin 0.04843280284009942 leaves 565209
+quad 4/0 margin 0.07003598444693931 leaves 557502
+quad 1/0 margin 0.0633838693281559 leaves 583584
+quad 3/1 margin 0.03162071884562636 leaves 617492
+quad 1/1 margin 0.048692537589999974 leaves 631135
+quad 2/1 margin 0.03417704036695213 leaves 623057
+quad 4/1 margin 0.061967959833935805 leaves 572174
+quad 5/0 margin 0.03530790886504652 leaves 582569
+quad 7/0 margin 0.06205141787675002 leaves 570193
+quad 6/0 margin 0.04883056311501984 leaves 572720
+quad 8/0 margin 0.08530249881578926 leaves 553239
+quad 5/1 margin 0.029167073370409597 leaves 603835
+quad 6/1 margin 0.042228083499863 leaves 581645
+quad 7/1 margin 0.05370649919501125 leaves 593524
+quad 8/1 margin 0.07312585225266184 leaves 576696
+quad 9/0 margin 0.043301104912178964 leaves 554478
+quad 10/0 margin 0.031054802874471064 leaves 550334
+quad 9/1 margin 0.03356191793041414 leaves 593461
+quad 12/0 margin 0.04358577164492802 leaves 575464
+quad 11/0 margin 0.030437080973682272 leaves 581736
+quad 10/1 margin 0.01848271633233486 leaves 587007
+quad 11/1 margin 0.018415917302590488 leaves 603030
+quad 12/1 margin 0.03011942560473086 leaves 592187
+quad 13/0 margin 0.06654045984159941 leaves 566847
+quad 14/1 margin 0.02206304603345171 leaves 594441
+quad 14/0 margin 0.04050250841577995 leaves 563907
+quad 13/1 margin 0.052321244131590075 leaves 593559
+quad 15/0 margin 0.04185105935730254 leaves 567554
+quad 16/0 margin 0.07802061537788935 leaves 532463
+quad 15/1 margin 0.025521507064030266 leaves 602631
+quad 16/1 margin 0.06102408755959767 leaves 599173
+quad 17/0 margin 0.051808355527050334 leaves 560526
+quad 18/0 margin 0.04916081551134115 leaves 551909
+quad 17/1 margin 0.03605912044690004 leaves 613614
+quad 19/0 margin 0.047631687158214246 leaves 543012
+quad 20/0 margin 0.05170063146112168 leaves 547142
+quad 18/1 margin 0.031295103337533256 leaves 626557
+quad 19/1 margin 0.02888779797796505 leaves 621153
+quad 20/1 margin 0.03224255326011547 leaves 623778
+quad 21/0 margin 0.05942080090724393 leaves 555563
+quad 22/0 margin 0.01564779447395234 leaves 526331
+quad 21/1 margin 0.038409764133739595 leaves 611892
+quad 23/0 margin 0.03732462323166225 leaves 547933
+quad 23/1 margin 0.023181171989629927 leaves 588575
+quad 24/0 margin 0.06763075606766698 leaves 574624
+quad 24/1 margin 0.06467198036027688 leaves 584627
+quad 25/0 margin 0.006849494450338813 leaves 564691
+quad 25/1 margin 0.007573947544385272 leaves 579881
+quad 26/0 margin 0.04902799486108075 leaves 578397
+quad 26/1 margin 0.0441012822356054 leaves 598305
+quad 27/0 margin 0.02996242790837867 leaves 581246
+quad 27/1 margin 0.02652983324272085 leaves 582394
+quad 28/1 margin 0.048260312042009215 leaves 572643
+quad 28/0 margin 0.05234712286357259 leaves 572251
+quad 29/0 margin 0.0667913273922462 leaves 573623
+quad 29/1 margin 0.05802075473482141 leaves 589156
+quad 30/0 margin 0.02773691179267123 leaves 595449
+quad 31/1 margin 0.05176364286512462 leaves 586986
+quad 31/0 margin 0.06185814514553994 leaves 569395
+quad 32/0 margin 0.061930394474296255 leaves 555619
+quad 30/1 margin 0.018177915900923998 leaves 603506
+quad 33/0 margin 0.03867725200021378 leaves 561478
+quad 32/1 margin 0.0488112960585326 leaves 615028
+quad 33/1 margin 0.02606087310826869 leaves 596156
+quad 34/0 margin 0.08544376501148403 leaves 579741
+quad 34/1 margin 0.07427457391668707 leaves 575604
+quad 36/1 margin 0.025102211755901105 leaves 601483
+quad 36/0 margin 0.04053774592242803 leaves 561772
+quad 37/0 margin 0.06217531719161132 leaves 549606
+quad 35/0 margin 0.00562174226351859 leaves 584347
+quad 35/1 margin 0.001670164991572161 leaves 775874
+quad 37/1 margin 0.04509084426734305 leaves 626368
+quad 38/0 margin 0.05895517085679149 leaves 565188
+quad 38/1 margin 0.04224917390117714 leaves 614734
+quad 39/1 margin 0.057334858229542165 leaves 610723
+quad 39/0 margin 0.07461406167856154 leaves 534843
+quad 40/0 margin 0.0864537624487184 leaves 548745
+quad 40/1 margin 0.06889706836899075 leaves 593734
+quad 41/0 margin 0.045934103313614943 leaves 569780
+quad 41/1 margin 0.045335485903235724 leaves 571572
+quad 42/0 margin 0.005609458952982302 leaves 576710
+quad 43/0 margin 0.0399811933610486 leaves 576451
+quad 42/1 margin 0.0057473539889537845 leaves 563424
+quad 43/1 margin 0.03662684770116043 leaves 611542
+quad 44/1 margin 0.06368372356172938 leaves 587854
+quad 44/0 margin 0.06882864116470618 leaves 568674
+quad 45/0 margin 0.013284667978337921 leaves 576108
+quad 45/1 margin 0.010215386639372033 leaves 603436
+quad 46/0 margin 0.05339975809353205 leaves 573294
+quad 46/1 margin 0.0495249938263791 leaves 589436
+quad 47/0 margin 0.052842112870266494 leaves 615063
+quad 47/1 margin 0.058846148939219516 leaves 594511
+quad 48/0 margin 0.06222279486088726 leaves 591137
+quad 48/1 margin 0.062314267189350285 leaves 590108
+quad 49/0 margin 0.011595829927552098 leaves 622616
+quad 49/1 margin 0.01484843130310302 leaves 606635
+quad 50/0 margin 0.022802428176530595 leaves 591823
+quad 50/1 margin 0.022748928668861506 leaves 593244
+quad 51/0 margin 0.01592974473142497 leaves 583430
+quad 51/1 margin 0.009391336637457646 leaves 580049
+quad 52/0 margin 0.06924856448370008 leaves 579181
+quad 52/1 margin 0.053202142841645546 leaves 606369
+quad 53/0 margin 0.06630782866595585 leaves 556452
+quad 54/0 margin 0.04562334173754231 leaves 555850
+quad 53/1 margin 0.05529155329328981 leaves 602890
+quad 55/0 margin 0.053081365978569446 leaves 555878
+quad 54/1 margin 0.03224873651280234 leaves 603331
+quad 55/1 margin 0.04751384630306407 leaves 577571
+quad 56/1 margin 0.06452985725728147 leaves 590339
+quad 56/0 margin 0.07140195918354246 leaves 558930
+quad 57/0 margin 0.05704096932895146 leaves 596947
+quad 58/1 margin 0.028772508567096487 leaves 578775
+quad 57/1 margin 0.0658101950913088 leaves 555822
+quad 59/0 margin 0.033450467837959706 leaves 604024
+quad 58/0 margin 0.020421304335100633 leaves 603569
+quad 59/1 margin 0.04327977096315704 leaves 557551
+quad 60/0 margin 0.062066573147645146 leaves 603233
+quad 60/1 margin 0.07493749436924761 leaves 572846
+quad 61/0 margin 0.017887412005354212 leaves 618584
+quad 62/0 margin 0.06403446744549865 leaves 590850
+quad 61/1 margin 0.025829909339055185 leaves 580049
+quad 62/1 margin 0.0673438229570086 leaves 576164
+quad 63/0 margin 0.06099239811667165 leaves 600482
+quad 64/1 margin 0.08827664763588573 leaves 545805
+quad 64/0 margin 0.0739770166854189 leaves 591025
+quad 63/1 margin 0.07170984449640844 leaves 548024
+quad 65/0 margin 0.057831709726603966 leaves 593384
+quad 65/1 margin 0.07237735045494183 leaves 549627
+quad 66/1 margin 0.04432571557577206 leaves 585215
+quad 67/0 margin 0.03678567212139506 leaves 625010
+quad 66/0 margin 0.04115015981631005 leaves 574743
+quad 67/1 margin 0.055144209997406914 leaves 569255
+quad 68/0 margin 0.005982307572654539 leaves 597717
+quad 68/1 margin 0.006603022635501809 leaves 589065
+quad 70/0 margin 0.018912859805081787 leaves 547086
+quad 69/0 margin 0.035931586656819184 leaves 569570
+quad 71/0 margin 0.05597944416316109 leaves 546127
+quad 69/1 margin 0.02267478549672072 leaves 597822
+quad 71/1 margin 0.03194330520043963 leaves 636854
+quad 72/0 margin 0.05070230485307161 leaves 535452
+quad 70/1 margin 0.009484174565633193 leaves 792240
+quad 72/1 margin 0.02655226456908741 leaves 617933
+quad 73/0 margin 0.0773625196736898 leaves 567288
+quad 74/0 margin 0.01723439032745878 leaves 575030
+quad 74/1 margin 0.010933269856586126 leaves 593279
+quad 73/1 margin 0.06573328456142961 leaves 582345
+quad 76/0 margin 0.05418722122348049 leaves 548640
+quad 75/1 margin 0.014051796109167071 leaves 596317
+quad 76/1 margin 0.030860643717197288 leaves 638576
+quad 75/0 margin 0.024948135732826643 leaves 575821
+quad 77/0 margin 0.04955541710690418 leaves 553561
+quad 78/0 margin 0.061438030828254865 leaves 534318
+quad 77/1 margin 0.0329506153558382 leaves 606033
+quad 79/0 margin 0.05798173493203369 leaves 543712
+quad 78/1 margin 0.038244468842954 leaves 605984
+quad 79/1 margin 0.036029491094988986 leaves 623904
+quad 80/0 margin 0.07153640452948207 leaves 562458
+quad 80/1 margin 0.05113364201776926 leaves 592607
+quad 81/0 margin 0.06433917354682696 leaves 586727
+quad 82/0 margin 0.061684957293460616 leaves 595764
+quad 82/1 margin 0.05113826948214341 leaves 592950
+quad 81/1 margin 0.053379911764204806 leaves 557369
+quad 83/0 margin 0.042657679243473696 leaves 594749
+quad 83/1 margin 0.03496289387969541 leaves 555423
+quad 84/0 margin 0.0558045435619412 leaves 593139
+quad 84/1 margin 0.04454652011282046 leaves 565811
+quad 85/0 margin 0.062229093878881446 leaves 578341
+quad 86/0 margin 0.06997321112392847 leaves 547450
+quad 85/1 margin 0.059119903971216116 leaves 575912
+quad 87/1 margin 0.052720523569474625 leaves 597577
+quad 87/0 margin 0.06929748077258722 leaves 575905
+quad 86/1 margin 0.04851176979826156 leaves 619046
+quad 88/0 margin 0.059201271167814706 leaves 545693
+quad 88/1 margin 0.04569710136636418 leaves 577879
+quad 89/0 margin 0.0407083896494484 leaves 542501
+quad 89/1 margin 0.027000482218855263 leaves 574925
+quad 90/0 margin 0.08137467786610324 leaves 557516
+quad 91/0 margin 0.07385690023906175 leaves 526828
+quad 90/1 margin 0.06510153367249721 leaves 623001
+quad 92/0 margin 0.016397911505617885 leaves 592719
+quad 91/1 margin 0.058016163707120094 leaves 591655
+quad 92/1 margin 0.006574101055334139 leaves 586020
+quad 93/0 margin 0.019959013877158198 leaves 592236
+quad 93/1 margin 0.007770305021161623 leaves 614244
+quad 94/0 margin 0.055546829244303424 leaves 575415
+quad 95/0 margin 0.0415798050024428 leaves 574253
+quad 94/1 margin 0.04744110500519716 leaves 586622
+quad 95/1 margin 0.0309134375475313 leaves 588435
+quad 96/0 margin 0.028246720896452693 leaves 569969
+quad 96/1 margin 0.015511246713475119 leaves 604570
+quad 98/0 margin 0.07197314136503508 leaves 566553
+quad 97/1 margin 0.049553842899086056 leaves 608133
+quad 97/0 margin 0.06194965355820587 leaves 573028
+quad 98/1 margin 0.06304604136815245 leaves 578306
+quad 99/1 margin 0.034524886395434794 leaves 591599
+quad 99/0 margin 0.044929867760555485 leaves 605172
+quad 100/0 margin 0.062271981617510797 leaves 597990
+quad 100/1 margin 0.053824437319626495 leaves 592418
+quad 101/0 margin 0.07055621508186166 leaves 543516
+quad 101/1 margin 0.06052630600402425 leaves 545385
+quad 102/0 margin 0.08605936334575857 leaves 562227
+quad 104/0 margin 0.05334235571176751 leaves 572839
+quad 102/1 margin 0.07295635001190308 leaves 599866
+quad 103/0 margin 0.0896879166233935 leaves 577361
+quad 103/1 margin 0.07927710926422811 leaves 574113
+quad 104/1 margin 0.04400185499769768 leaves 593328
+quad 105/1 margin 0.05133826709627622 leaves 598711
+quad 105/0 margin 0.06447333209027105 leaves 569850
+quad 106/0 margin 0.07239021297367443 leaves 574890
+quad 106/1 margin 0.06680914970513026 leaves 546225
+quad 107/0 margin 0.07315173931424483 leaves 608847
+quad 107/1 margin 0.06992474507839597 leaves 571166
+quad 108/0 margin 0.058858493623871015 leaves 599726
+quad 108/1 margin 0.05819656696160414 leaves 583304
+quad 109/1 margin 0.0281343420536781 leaves 585103
+quad 109/0 margin 0.037034374824910885 leaves 579720
+quad 110/0 margin 0.03551361953225425 leaves 615945
+quad 110/1 margin 0.025993588488222506 leaves 595575
+quad 111/0 margin 0.05792626642661002 leaves 580322
+quad 111/1 margin 0.05907014267866022 leaves 588470
+quad 112/1 margin 0.04662433519910079 leaves 578404
+quad 113/0 margin 0.06934937842641058 leaves 586153
+quad 112/0 margin 0.05144998412995737 leaves 589100
+quad 113/1 margin 0.05925769267359533 leaves 573434
+quad 115/0 margin 0.06359277450564373 leaves 580329
+quad 114/1 margin 0.06990890993558667 leaves 597514
+quad 114/0 margin 0.07854138895123358 leaves 605599
+quad 115/1 margin 0.04766454897006676 leaves 597948
+quad 116/0 margin 0.05000970442616559 leaves 567512
+quad 116/1 margin 0.03363582030206838 leaves 623792
+quad 117/1 margin 0.04254394993929504 leaves 604682
+quad 117/0 margin 0.0584766349744752 leaves 557516
+quad 118/0 margin 0.05781383475267578 leaves 553463
+quad 119/0 margin 0.07732580470619106 leaves 578572
+quad 118/1 margin 0.041983667320001875 leaves 603604
+quad 119/1 margin 0.07060525589473271 leaves 595995
+quad 120/0 margin 0.05399486123131046 leaves 601049
+quad 120/1 margin 0.048699103536818944 leaves 577795
+quad 121/0 margin 0.03237470672521991 leaves 581673
+quad 121/1 margin 0.02553614224988438 leaves 583871
+quad 122/0 margin 0.05059346247732933 leaves 590234
+quad 122/1 margin 0.04609512733599157 leaves 567015
+quad 123/1 margin 0.03814793541531088 leaves 613775
+quad 123/0 margin 0.04197749666051698 leaves 601819
+quad 125/0 margin 0.07189327076589458 leaves 549256
+quad 124/1 margin 0.05724344286667187 leaves 579699
+quad 124/0 margin 0.06190353930827171 leaves 604780
+quad 126/0 margin 0.07779220011275376 leaves 572412
+quad 125/1 margin 0.0804634525739094 leaves 594952
+quad 126/1 margin 0.07078397672041344 leaves 597542
+quad 127/0 margin 0.05524601042842986 leaves 577382
+quad 127/1 margin 0.054155838138654884 leaves 661305
+single-quad archive: minimum surplus 0.001670164991572161
+Uncovered indices [433, 434, 437, 502, 505, 612, 614, 635, 636]
+PASS: at least 8098 of 8107 single-quad codes excluded.
+End-to-end wall 176.92 s. Child CPU 1159.5 s.
+PASS singlequad in 177.2 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_barrier.py
+Energy upper numerator 287302515229332130726230377088947491 denominator 1000000000000000000000000000000000
+Dot product radius upper numerator 500000004413880475010000000000 denominator 100000000000000000000000000000000
+All degrees verified. Tail starts at 1800
+Energy upper numerator 287296870788075835979948978519480731 denominator 1000000000000000000000000000000000
+Dot product radius upper numerator 5000000004413880475010000000000 denominator 100000000000000000000000000000000
+Gram sum lower bound in micro-units 190668
+Projection lower bound in micro-units 21176
+All degrees verified. Tail starts at 1800
+Energy upper numerator 287300733098042590741823665122910929 denominator 1000000000000000000000000000000000
+Gram sum lower bound in micro-units 287180
+All degrees verified. Tail starts at 1800
+
+Running $HOME/Desktop/N27/.venv/bin/python -B rank/check.py
+barrier (6, 11, 16, 12): rank inequality violated by factor > 17.578.
+outer (6, 11, 16, 12): rank inequality violated by factor > 1.473.
+barrier209 (14, 15, 22, 25): rank inequality violated by factor > 1.219.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B equilibrium/obstruction.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+161 energy upper 287.28928711937056 Gram lower 5.84999779144897 Gram upper 5.849997802359752
+PASS  All harmonic degrees on graph 161.
+209 energy upper 287.2826100480527 Gram lower 5.850000565135538 Gram upper 5.850000576772289
+PASS  All harmonic degrees on graph 209.
+PASS methods in 37.0 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/gap_check.py 890 950
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+Cutoff 0.890, d in [0.887, 0.905], margin 0.0001472
+Cutoff 0.890, d in [0.905, 0.945], margin 0.0050989
+Cutoff 0.890, d in [0.945, 1.005], margin 0.0056497
+Cutoff 0.890, d in [1.005, 1.045], margin 0.0123615
+Cutoff 0.890, d in [1.045, 1.085], margin 0.0030266
+Cutoff 0.890, d in [1.085, 1.095], margin 0.0004956
+Cutoff 0.950, d in [0.780, 0.790], margin 0.0126430
+Cutoff 0.950, d in [0.790, 0.810], margin 0.0185553
+Cutoff 0.950, d in [0.810, 0.860], margin 0.0418990
+Cutoff 0.950, d in [0.860, 0.960], margin 0.0284023
+Cutoff 0.950, d in [0.960, 1.060], margin 0.0252145
+Cutoff 0.950, d in [1.060, 1.160], margin 0.0284863
+Cutoff 0.950, d in [1.160, 1.220], margin 0.0085162
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_exclusions.py initial delaunay
+initial graph cells excluded 177 of 271
+Minimum surplus in units of 10^-9, rounded down 658083
+Excluded graph IDs [89, 207, 229, 233, 234, 237, 242, 243]
+delaunay graph cells excluded 8 of 271
+Minimum surplus in units of 10^-9, rounded down 903863
+PASS extra in 19.5 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B budget/check.py
+Automorphism orders [(1, 195), (2, 62), (3, 2), (4, 6), (6, 3), (12, 1), (20, 2)]
+Quadrilaterals, masks, lower bound on plane maps
+0 271 271
+1 20325 8600
+2 658530 139028
+3 12117721 1279126
+4 140117384 7395231
+5 1064511498 28091663
+6 5401690632 71272697
+7 18264173391 120492200
+8 40382711985 133204527
+9 56253688783 92776587
+10 46365132805 38233322
+11 20340634360 8386421
+12 3907577134 805522
+13 208441209 21484
+From 2 through 13: 192341455432 masks and at least 502097808 distinct plane maps.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B budget/replay.py 12
+34.1214s 125.9091ms/pass 271 jobs x12
+Tools and proposals 47.7 s.
+All 271 integer affine bounds ready in 65.94 s.
+Primal matchings, 2 to 13 deletions.
+Certified 134817199476 of 192341455432 left 57524255956 wall 67.92 s.
+40.6875s 150.1384ms/pass 271 jobs x12
+Tools and proposals 51.18 s.
+All 271 integer affine bounds ready in 63.25 s.
+Dual matchings. Maximum simultaneous frontier states 840
+Quadrilaterals, masks, excluded, left
+2 711375 293672 417703
+3 15440225 6648813 8791412
+4 232944825 105173989 127770836
+5 2595218763 1235093144 1360125619
+6 22141792130 11138215739 11003576391
+7 148068185970 78797748903 69270437067
+8 787931005391 443501575359 344429430032
+9 3368639908235 2001377444763 1367262463472
+10 11634160736453 7276388299201 4357772437252
+11 32528235711173 21336554987321 11191680723852
+12 73569879646787 50396006910340 23173872736447
+13 134131111440125 95506326619518 38624784820607
+Certified 177051439010762 of 256193012741452 left 79141573730690 wall 78.12 s.
+PASS bulk in 151.1 seconds
+Requested checks passed in 1023.3 seconds.
+The remaining graph cover and global localization are open.

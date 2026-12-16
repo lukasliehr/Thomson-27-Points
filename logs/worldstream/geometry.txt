@@ -1,0 +1,65 @@
+Wed Dec 16 09:42:14 UTC 2026
+
+Running $HOME/N27/.venv/bin/python -B zonal/gap_check.py 900
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+Cutoff 0.900, d in [0.865, 0.880], margin 0.0037444
+Cutoff 0.900, d in [0.880, 0.920], margin 0.0038988
+Cutoff 0.900, d in [0.920, 1.000], margin 0.0022953
+Cutoff 0.900, d in [1.000, 1.080], margin 0.0032466
+Cutoff 0.900, d in [1.080, 1.120], margin 0.0019732
+
+Running $HOME/N27/.venv/bin/python -B zonal/counts.py
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+At least 59 pairs have chord < 0.890. LP gives 58.795029.
+At least 60 pairs have chord < 0.900. LP gives 59.833084.
+At least 64 pairs have chord < 0.950. LP gives 63.481641.
+At least 70 pairs have chord < 1.120. LP gives 69.690622.
+At most 7 pairs have chord <= 0.600. LP gives 7.167826.
+At most 12 pairs have chord <= 0.625. LP gives 12.241887.
+At most 21 pairs have chord <= 0.650. LP gives 21.954874.
+At most 39 pairs have chord <= 0.675. LP gives 39.987652.
+
+Running $HOME/N27/.venv/bin/python -B global/check_cap.py
+Cap OK: 21+28 Bernstein leaves. Empty cap at 829/1000 implies E > 287.30367.
+
+Running $HOME/N27/.venv/bin/python -B global/check_edge.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Forced hull edges through d=0.8590, margin 0.1740262
+Forced hull edges through d=0.8960, margin 0.0066592
+Forced hull edges through d=0.9000, margin 0.0120215
+
+Running $HOME/N27/.venv/bin/python -B global/check_sector.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+No empty contact semicircle. E > 287.302616 for an empty sector, 35 leaves, margin 0.00867009.
+
+Running $HOME/N27/.venv/bin/python -B global/check_degree.py
+Excluded degree >= 8, E >= 287.30758407 (rounded), 35 leaves.
+
+Running $HOME/N27/.venv/bin/python -B fan/check_three.py
+Valence three excluded. 249 Bernstein leaves. The hypothetical fan would give E > 287.30545.
+
+Running $HOME/N27/.venv/bin/python -B fan/check_triangle.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+slab 0.829 0.834 leaves 51 1
+slab 0.834 0.839 leaves 62 1
+slab 0.839 0.844 leaves 64 1
+slab 0.844 0.849 leaves 63 1
+slab 0.849 0.8545 leaves 63 1
+No such triangle. 308 Bernstein leaves. 0.7572386264801025 s
+
+Running $HOME/N27/.venv/bin/python -B zonal/geometry.py
+Possible inner point requires d in 1.056 1.414
+Inner to any common point, dot >= 0.5406077 or distance <= 0.9585325242264865
+PASS geometry in 13.7 seconds
+Requested checks passed in 13.7 seconds.
+The general quadrilateral case remains open.
+geometry OK
+Wed Dec 16 09:42:28 UTC 2026

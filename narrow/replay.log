@@ -1,0 +1,17 @@
+long sides 0 leaves 581
+long sides 1 leaves 4173
+long sides 2 leaves 634
+p,L,min surplus 0 10 [0.001734149610783858417553 +/- 2.50e-25]
+p,L,min surplus 1 9 [0.010559739841933858417553 +/- 2.69e-25]
+p,L,min surplus 2 7 [0.002066459979983858417553 +/- 2.39e-25]
+p,L,min surplus 3 6 [0.010892050211133858417553 +/- 2.48e-25]
+Total leaves 5388 seconds 0.332897881999088
+Profiles after the short and long triangle bound 1737
+Two pentagons minimum surplus / 1e-9 31920312
+v12 16771 leaves 594 profiles left 2.543 seconds
+One pentagon minimum surplus / 1e-9 34706
+precision6v 229147 leaves 356 profiles left 12.954 seconds
+Eight or more quadrilaterals minimum surplus / 1e-9 761472
+quad8 29715 leaves 250 profiles left 8.796 seconds
+Remaining profiles by number of quadrilaterals
+[9, 21, 37, 46, 49, 44, 30, 14] total 250 seconds 24.636

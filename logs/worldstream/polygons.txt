@@ -1,0 +1,63 @@
+Wed Dec 16 09:42:14 UTC 2026
+
+Running $HOME/N27/.venv/bin/python -B narrow/replay.py
+long sides 0 leaves 581
+long sides 1 leaves 4173
+long sides 2 leaves 634
+p,L,min surplus 0 10 [0.001734149610783858417553 +/- 2.50e-25]
+p,L,min surplus 1 9 [0.010559739841933858417553 +/- 2.69e-25]
+p,L,min surplus 2 7 [0.002066459979983858417553 +/- 2.39e-25]
+p,L,min surplus 3 6 [0.010892050211133858417553 +/- 2.48e-25]
+Total leaves 5388 seconds 0.14651325112208724
+Profiles after the short and long triangle bound 1737
+Two pentagons minimum surplus / 1e-9 31920312
+v12 16771 leaves 594 profiles left 1.085 seconds
+One pentagon minimum surplus / 1e-9 34706
+precision6v 229147 leaves 356 profiles left 5.997 seconds
+Eight or more quadrilaterals minimum surplus / 1e-9 761472
+quad8 29715 leaves 250 profiles left 2.074 seconds
+Remaining profiles by number of quadrilaterals
+[9, 21, 37, 46, 49, 44, 30, 14] total 250 seconds 9.308
+
+Running $HOME/N27/.venv/bin/python -B geometry3/gap.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+1120 1145 990 12 margin 0.01583371412226889
+1145 1165 1000 12 margin 0.005379510548311585
+1165 1175 1005 20 margin 0.0013614642863824793
+PASS. Common 0.90 contact for all chords from 1.12 to 1.175.
+
+Running $HOME/N27/.venv/bin/python -B geometry3/nested.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+1.175 to 1.190 920 1008 margin 0.004024357436220906
+1.175 to 1.190 0 1074 margin 0.0015832412530052463
+PASS. Common 0.90 contact through 1.190.
+
+Running $HOME/N27/.venv/bin/python -B geometry3/crossing.py
+PASS. At chord <= 0.953699 every crossed contact joins common contacts.
+
+Running $HOME/N27/.venv/bin/python -B geometry3/hull.py
+ wedge 0 3592 0 -1.847147705078125e-08
+ wedge 1 41910 0 -1.659393310546875e-08
+ wedge 2 3753 0 -1.659393310546875e-08
+profile 0 0 surplus 0.011994063687230147
+ wedge 0 2486 0 -3.0771044921875e-09
+ wedge 1 16493 0 -2.2420060424804686e-08
+profile 1 0 surplus 0.0507543466575856
+ wedge 0 2423 0 -2.332664611816406e-08
+ wedge 1 25824 0 -6.727540893554687e-09
+profile 2 0 surplus 0.014830665093809472
+ wedge 0 3165 0 -8.595142822265625e-09
+ wedge 1 28134 0 -1.9149755859375e-08
+ wedge 2 28477 0 -2.85147705078125e-08
+profile 2 1 surplus 0.00306871391720826
+ wedge 0 2213 0 -2.0615571899414063e-08
+ wedge 1 86759 0 -7.4933642578125e-09
+profile 3 0 surplus 0.014283447323833784
+ wedge 1 88670 0 -1.2844598388671876e-09
+profile 4 0 surplus 0.01369511607610308
+PASS. Hull degree at most eight. Every eight-valent vertex is the tip of a pentagon. 2.23 s
+PASS polygons in 18.1 seconds
+Requested checks passed in 18.1 seconds.
+The general quadrilateral case remains open.
+polygons OK
+Wed Dec 16 09:42:32 UTC 2026

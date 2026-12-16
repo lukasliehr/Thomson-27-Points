@@ -1,0 +1,3 @@
+161 D upper 333/500 via 485040794679/125000000000 > 97/25
+434 D upper 701/1000 via 8574258997199/2000000000000 > 107/25
+PASS normalized scalar identities and alignment bounds.

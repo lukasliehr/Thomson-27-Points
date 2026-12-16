@@ -1,0 +1,129 @@
+Wed Dec 16 09:44:06 UTC 2026
+
+Running $HOME/N27/.venv/bin/python -B families/replay.py --jobs 16
+Tools and tables 13.68 seconds
+1 0 nodes 288306 leaves 5593 outputs 1416
+10 pass1 n 1416 excluded 1239 left 177 time 2.025 fit 1.868 check 0.151 cpu 11.066
+10 pass2 n 177 excluded 160 left 17 time 0.96 fit 0.917 check 0.036 cpu 5.465
+10 pass3 n 17 excluded 15 left 2 time 0.511 fit 0.436 check 0.055 cpu 1.886
+10 pass4 n 2 excluded 0 left 2 time 1.158 fit 1.112 check 0.041 cpu 1.348
+Profile 10 of 1416 codes 2 need fixed factors
+0 1 nodes 2355330 leaves 18358 outputs 2784
+01 pass1 n 2784 excluded 2460 left 324 time 3.9 fit 3.717 check 0.173 cpu 21.784
+01 pass2 n 324 excluded 296 left 28 time 1.703 fit 1.651 check 0.044 cpu 9.485
+01 pass3 n 28 excluded 28 left 0 time 0.467 fit 0.424 check 0.037 cpu 2.456
+Profile 01 of 2784 codes 0 need fixed factors
+2 0 nodes 776867 leaves 23944 outputs 3107
+20 pass1 n 3107 excluded 3069 left 38 time 3.146 fit 2.821 check 0.315 cpu 14.647
+20 pass2 n 38 excluded 38 left 0 time 0.237 fit 0.188 check 0.042 cpu 1.074
+Profile 20 of 3107 codes 0 need fixed factors
+3 0 nodes 910475 leaves 35935 outputs 2796
+30 pass1 n 2796 excluded 2796 left 0 time 1.955 fit 1.682 check 0.263 cpu 9.651
+Profile 30 of 2796 codes 0 need fixed factors
+0 2 nodes 24353335 leaves 164676 outputs 12767
+02 pass1 n 8192 excluded 8173 left 19 time 7.686 fit 6.806 check 0.856 cpu 31.681
+02 pass1 n 12767 excluded 12680 left 87 time 13.713 fit 12.349 check 1.291 cpu 53.654
+02 pass2 n 87 excluded 87 left 0 time 0.547 fit 0.481 check 0.062 cpu 2.116
+Profile 02 of 12767 codes 0 need fixed factors
+1 1 nodes 8096615 leaves 74045 outputs 24816
+11 pass1 n 8192 excluded 7746 left 446 time 11.878 fit 11.125 check 0.723 cpu 55.116
+11 pass1 n 16384 excluded 15937 left 447 time 19.952 fit 18.512 check 1.378 cpu 87.622
+11 pass1 n 24576 excluded 24129 left 447 time 26.411 fit 24.17 check 2.103 cpu 113.171
+11 pass1 n 24816 excluded 24369 left 447 time 26.615 fit 24.322 check 2.144 cpu 113.827
+11 pass2 n 447 excluded 435 left 12 time 1.834 fit 1.76 check 0.064 cpu 10.608
+11 pass3 n 12 excluded 11 left 1 time 0.481 fit 0.429 check 0.042 cpu 1.355
+11 pass4 n 1 excluded 0 left 1 time 0.563 fit 0.528 check 0.031 cpu 0.761
+Profile 11 of 24816 codes 1 need fixed factors
+2 1 nodes 29278015 leaves 504803 outputs 78787
+21 pass1 n 8192 excluded 8120 left 72 time 8.38 fit 7.883 check 0.47 cpu 40.668
+21 pass1 n 16384 excluded 16312 left 72 time 15.152 fit 14.048 check 1.047 cpu 76.564
+21 pass1 n 24576 excluded 24504 left 72 time 21.111 fit 19.15 check 1.869 cpu 106.772
+21 pass1 n 32768 excluded 32696 left 72 time 29.656 fit 26.645 check 2.885 cpu 135.675
+21 pass1 n 40960 excluded 40888 left 72 time 37.395 fit 33.574 check 3.648 cpu 161.906
+21 pass1 n 49152 excluded 49080 left 72 time 43.494 fit 38.984 check 4.293 cpu 188.048
+21 pass1 n 57344 excluded 57272 left 72 time 49.519 fit 44.325 check 4.944 cpu 213.179
+21 pass1 n 65536 excluded 65464 left 72 time 55.335 fit 49.244 check 5.812 cpu 237.791
+21 pass1 n 73728 excluded 73656 left 72 time 61.024 fit 54.161 check 6.53 cpu 259.813
+21 pass1 n 78787 excluded 78715 left 72 time 63.887 fit 56.542 check 6.976 cpu 271.36
+21 pass2 n 72 excluded 72 left 0 time 0.32 fit 0.28 check 0.036 cpu 1.637
+Profile 21 of 78787 codes 0 need fixed factors
+1 2 nodes 54441139 leaves 424119 outputs 164566
+12 pass1 n 8192 excluded 8154 left 38 time 6.53 fit 5.935 check 0.559 cpu 36.578
+12 pass1 n 16384 excluded 16346 left 38 time 12.345 fit 11.062 check 1.193 cpu 69.056
+12 pass1 n 24576 excluded 24538 left 38 time 18.756 fit 16.609 check 2.029 cpu 98.029
+12 pass1 n 32768 excluded 32699 left 69 time 29.224 fit 26.25 check 2.817 cpu 137.407
+12 pass1 n 40960 excluded 40891 left 69 time 34.84 fit 31.236 check 3.403 cpu 168.064
+12 pass1 n 49152 excluded 49083 left 69 time 42.852 fit 38.263 check 4.353 cpu 200.815
+12 pass1 n 57344 excluded 57275 left 69 time 51.169 fit 45.6 check 5.273 cpu 232.936
+12 pass1 n 65536 excluded 65467 left 69 time 59.217 fit 52.728 check 6.163 cpu 262.104
+12 pass1 n 73728 excluded 73659 left 69 time 65.57 fit 58.311 check 6.901 cpu 289.404
+12 pass1 n 81920 excluded 81851 left 69 time 71.588 fit 63.645 check 7.548 cpu 315.868
+12 pass1 n 90112 excluded 90043 left 69 time 76.785 fit 68.1 check 8.256 cpu 342.725
+12 pass1 n 98304 excluded 98235 left 69 time 83.021 fit 73.293 check 9.269 cpu 367.852
+12 pass1 n 106496 excluded 106427 left 69 time 89.625 fit 78.974 check 10.152 cpu 392.902
+12 pass1 n 114688 excluded 114619 left 69 time 95.971 fit 84.502 check 10.933 cpu 419.245
+12 pass1 n 122880 excluded 122811 left 69 time 101.022 fit 88.93 check 11.532 cpu 442.641
+12 pass1 n 131072 excluded 131003 left 69 time 105.212 fit 92.543 check 12.074 cpu 469.602
+12 pass1 n 139264 excluded 139195 left 69 time 109.462 fit 96.357 check 12.48 cpu 493.707
+12 pass1 n 147456 excluded 147387 left 69 time 113.04 fit 99.519 check 12.865 cpu 518.064
+12 pass1 n 155648 excluded 155579 left 69 time 116.559 fit 102.494 check 13.375 cpu 539.318
+12 pass1 n 163840 excluded 163771 left 69 time 119.671 fit 105.15 check 13.8 cpu 559.241
+12 pass1 n 164566 excluded 164497 left 69 time 119.903 fit 105.317 check 13.859 cpu 560.703
+12 pass2 n 69 excluded 69 left 0 time 0.312 fit 0.271 check 0.033 cpu 1.67
+Profile 12 of 164566 codes 0 need fixed factors
+Testing fixed final factors
+EbcdeGcaefghGabhijdGac 800 certified surplus [0.001070041090475154, 0.006869646531578786]
+EbcdeGcaefghGabhijdGac 840 certified surplus [0.00047365154167205797, 0.0019010341463869312]
+EbcdeGcaefghGabhijdGac 0 certified surplus [0.0006183872596656323]
+PASS: all 291039 triangular codes with exceptional degrees excluded.
+End-to-end wall 284.21 s. Child CPU 1132.28 s.
+
+Running $HOME/N27/.venv/bin/python -B angular/replay.py
+7 margin 0.04953743944438258 leaves 311900
+27 margin 0.04080826976780743 leaves 304970
+32 margin 0.06372059916172639 leaves 304480
+39 margin 0.012198517560272647 leaves 313321
+46 margin 0.008372413061481756 leaves 320993
+81 margin 0.007560668297455122 leaves 301827
+112 margin 0.026579012712693334 leaves 312467
+122 margin 0.052554715867329405 leaves 303899
+150 margin 0.049799425037382376 leaves 300168
+159 margin 0.04573836259414217 leaves 301701
+178 margin 0.02656481717534375 leaves 309919
+244 margin 0.019967027236252287 leaves 313300
+245 margin 0.012535079116240855 leaves 311606
+82 margin 0.0008418895143195703 leaves 699413
+Mask 15 209 margin 0.0002624446638687719 leaves 715270
+Mask 63 209 margin 0.0003576586943712869 leaves 654298
+Mask 31 209 margin 0.000686560062429901 leaves 690354
+Mask 7 209 margin 0.000883890227251909 leaves 723707
+Mask 27 209 margin 0.0008703115085514324 leaves 715319
+Mask 6 209 margin 0.0013813209999955565 leaves 706693
+Mask 23 209 margin 0.0014682922492489665 leaves 683552
+Mask 13 209 margin 0.0015915017592685534 leaves 706094
+Mask 30 209 margin 0.0016963715807633136 leaves 688272
+Mask 3 209 margin 0.0018648769386999178 leaves 728654
+Mask 19 209 margin 0.0020967990673695764 leaves 705252
+Mask 5 209 margin 0.0024921691408415353 leaves 700930
+Mask 21 209 margin 0.0026708532064980317 leaves 695411
+Mask 1 209 margin 0.002700916382379359 leaves 738290
+Mask 12 209 margin 0.002807470920674762 leaves 728794
+Mask 0 209 margin 0.0031386328208992385 leaves 734645
+PASS: with the ordinary exclusions and row 4, only 161 remains for triangular 5/6 maps.
+
+Running $HOME/N27/.venv/bin/python -B equilibrium/outer.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+Graph 161 Gram ceiling < 7.37742
+Graph 209 Gram ceiling < 7.72629
+
+Running $HOME/N27/.venv/bin/python -B angular/inner.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+161 margin -0.05819448843487655 leaves 1134932
+161: Gram upper bound [3.8796327378251033079282636563484717693334723973202515352921358932375168700588927750052483367457317118904848658924781163145727688546599177573095093401 +/- 3.24e-149]
+PASS triangular in 372.3 seconds
+Requested checks passed in 372.3 seconds.
+The general quadrilateral case remains open.
+triangular OK
+Wed Dec 16 09:50:18 UTC 2026

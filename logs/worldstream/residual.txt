@@ -1,0 +1,2 @@
+Contact vectors by q [(1, 15), (2, 26), (3, 29), (4, 31), (5, 31), (6, 30), (7, 14)]
+PASS 1042 joint count profiles and 176 distinct contact count profiles.

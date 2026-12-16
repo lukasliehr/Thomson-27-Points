@@ -1,0 +1,105 @@
+Wed Dec 16 10:33:30 UTC 2026
+
+Running $HOME/N27/.venv/bin/python -B deletion/critical.py 12
+mask13 margin 0.003554393843356911 leaves 1015918
+mask29 margin 0.008469808572372822 leaves 1068726
+mask60 margin 0.02774620326135043 leaves 969494
+mask31 margin 0.00974014685492744 leaves 1175063
+mask75 margin 0.006756152357599909 leaves 1070056
+mask61 margin 0.027624193191949063 leaves 1121443
+mask79 margin 0.02275821588759286 leaves 1138054
+mask77 margin 0.018907874477018447 leaves 1053326
+mask28 margin 0.005566950353768313 leaves 1010591
+mask23 margin 0.0019586942595725037 leaves 1198443
+mask63 margin 0.03540383712616264 leaves 1263928
+mask27 margin 0.0048887095478736455 leaves 1152236
+mask83 margin 0.005466116888235701 leaves 1068698
+mask82 margin 0.003925527889690672 leaves 1032186
+mask87 margin 0.02005101736246363 leaves 1196910
+mask92 margin 0.02332558455221307 leaves 989787
+mask85 margin 0.006654125055851991 leaves 1185381
+mask91 margin 0.023854244360234148 leaves 1120281
+mask86 margin 0.009854357697766413 leaves 1181398
+mask93 margin 0.03942835263499899 leaves 1108360
+mask94 margin 0.019536167637487757 leaves 1183358
+mask95 margin 0.047153793436686686 leaves 1200074
+mask111 margin 0.03009757810892438 leaves 1208873
+mask122 margin 0.018789671992734767 leaves 1208649
+mask107 margin 0.010423045763004735 leaves 1292376
+mask119 margin 0.024231018497279096 leaves 1231735
+mask121 margin 0.00717696960656383 leaves 1247940
+mask120 margin 0.008277871580760189 leaves 1102557
+mask124 margin 0.04427105403060088 leaves 1058387
+mask123 margin 0.03387507106526529 leaves 1316848
+mask125 margin 0.0522744308311899 leaves 1194187
+mask126 margin 0.05040577143763956 leaves 1196840
+mask205 margin 0.06257839411731701 leaves 1154070
+mask207 margin 0.0759892261765896 leaves 1188972
+mask115 margin 0.007538266451026109 leaves 1272993
+mask206 margin 0.01507851760622078 leaves 1169575
+mask127 margin 0.06396338897782426 leaves 1280805
+mask214 margin 0.012869972634790406 leaves 1228431
+mask215 margin 0.04527101056262183 leaves 1261604
+mask243 margin 0.023330821114812703 leaves 1297535
+mask223 margin 0.09046948298915324 leaves 1262906
+mask246 margin 0.03995576639472713 leaves 1287868
+mask247 margin 0.05809471631431965 leaves 1302428
+mask245 margin 0.026373308097245272 leaves 1295617
+mask254 margin 0.0883583159111547 leaves 1260302
+mask252 margin 0.0754613594852186 leaves 1203686
+mask253 margin 0.10302509610871637 leaves 1314006
+mask363 margin 0.007591024681965374 leaves 1328573
+mask367 margin 0.045329103039471935 leaves 1323708
+mask380 margin 0.05464167374033371 leaves 1201411
+mask381 margin 0.07045826891872257 leaves 1285628
+mask423 margin 0.07746860300253071 leaves 1104811
+mask431 margin 0.09730483723295942 leaves 1226625
+Minimum surplus 0.0019586942595725037 representatives 53
+Size 2 excluded 0 of 45
+Size 3 excluded 40 of 120
+Size 4 excluded 140 of 210
+Size 5 excluded 242 of 252
+Size 6 excluded 210 of 210
+Size 7 excluded 120 of 120
+PASS. Critical deletions of sizes six and seven on 161 all excluded.
+
+Running $HOME/N27/.venv/bin/python -B budget/reduced.py 12
+37.0335s 136.6549ms/pass 271 jobs x12
+Tools and proposals 43.38 s.
+All 271 integer affine bounds ready in 52.24 s.
+Dual matchings. Maximum simultaneous frontier states 840
+Quadrilaterals, masks, excluded, left
+2 711375 516048 195327
+3 15440225 10967081 4473144
+4 232944825 162121442 70823383
+5 2595218763 1763243259 831975504
+6 22141792130 14652984778 7488807352
+7 148068185970 95194222192 52873963778
+Certified 111784054800 of 173054293288 left 61270238488 wall 64.92 s.
+
+Running $HOME/N27/.venv/bin/python -B rigidity/audit.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS simultaneous quadratic matrix of order 351
+tri.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+s12.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+s17.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+sc16.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+sc19.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+u7.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+ua1.npz independent algebra audit passed
+PASS simultaneous quadratic matrix of order 351
+ua2.npz independent algebra audit passed
+PASS extensions in 90.7 seconds
+Requested checks passed in 90.7 seconds.
+The general quadrilateral case remains open.
+extensions OK
+Wed Dec 16 10:35:01 UTC 2026

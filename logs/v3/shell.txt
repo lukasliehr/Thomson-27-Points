@@ -1,0 +1,21 @@
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Scalar force inequalities, wide chords through D=19/40.
+PASS  Basis and polynomial corrections.
+PASS  wide stationary comparison, 0 < D <= 19/40, gamma=385524726779/1000000000000.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Scalar force inequalities, single0.90_1.027875 chords through D=1/2.
+PASS  Basis and polynomial corrections.
+PASS  single0.90_1.027875 stationary comparison, 19/40 < D <= 1/2, gamma=97380409637/250000000000.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Scalar force inequalities, single0.90_1.027875 chords through D=13/25.
+PASS  Basis and polynomial corrections.
+PASS  single0.90_1.027875 stationary comparison, 1/2 < D <= 13/25, gamma=3909730968683/10000000000000.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Scalar force inequalities, wide0.93 chords through D=13/25.
+PASS  Basis and polynomial corrections.
+PASS  wide0.93 stationary comparison, 0 < D <= 13/25, gamma=776580286407/2000000000000.
+PASS  Squared Gram cutoffs 1.9984029296875 and 2.38892992.

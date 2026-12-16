@@ -1,0 +1,186 @@
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/gap_check.py 900
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+Cutoff 0.900, d in [0.865, 0.880], margin 0.0037444
+Cutoff 0.900, d in [0.880, 0.920], margin 0.0038988
+Cutoff 0.900, d in [0.920, 1.000], margin 0.0022953
+Cutoff 0.900, d in [1.000, 1.080], margin 0.0032466
+Cutoff 0.900, d in [1.080, 1.120], margin 0.0019732
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/counts.py
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+At least 59 pairs have chord < 0.890. LP gives 58.795029.
+At least 60 pairs have chord < 0.900. LP gives 59.833084.
+At least 64 pairs have chord < 0.950. LP gives 63.481641.
+At least 70 pairs have chord < 1.120. LP gives 69.690622.
+At most 7 pairs have chord <= 0.600. LP gives 7.167826.
+At most 12 pairs have chord <= 0.625. LP gives 12.241887.
+At most 21 pairs have chord <= 0.650. LP gives 21.954874.
+At most 39 pairs have chord <= 0.675. LP gives 39.987652.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_cap.py
+Cap OK: 21+28 Bernstein leaves. Empty cap at 829/1000 implies E > 287.30367.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_edge.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Forced hull edges through d=0.8590, margin 0.1740262
+Forced hull edges through d=0.8960, margin 0.0066592
+Forced hull edges through d=0.9000, margin 0.0120215
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_sector.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+No empty contact semicircle. E > 287.302616 for an empty sector, 35 leaves, margin 0.00867009.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B global/check_degree.py
+Excluded degree >= 8, E >= 287.30758407 (rounded), 35 leaves.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B fan/check_three.py
+Valence three excluded. 249 Bernstein leaves. The hypothetical fan would give E > 287.30545.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B fan/check_triangle.py
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+slab 0.829 0.834 leaves 51 1
+slab 0.834 0.839 leaves 62 1
+slab 0.839 0.844 leaves 64 1
+slab 0.844 0.849 leaves 63 1
+slab 0.849 0.8545 leaves 63 1
+No such triangle. 308 Bernstein leaves. 0.6158761978149414 s
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/geometry.py
+Possible inner point requires d in 1.056 1.414
+Inner to any common point, dot >= 0.5406077 or distance <= 0.9585325242264865
+PASS geometry in 11.6 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B local/verify.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Chord derivative bound, degrees (9,5), 18 rectangles.
+PASS  Tangent curvature > 0.35759 perpendicular to the rotation orbit.
+PASS  E(Y) > E(X) + 0.003 G for 0 < G <= 0.14.
+PASS  Stationarity excludes 0 < G <= 0.072.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B local/projection.py
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  T <= 0.01 and E(Y) <= E(X) imply D < 1/8.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B local/competitor.py
+PASS  Chord derivative bound, degrees (9,5), 21 rectangles.
+Checking center 29
+PASS  E = [287.3095304368 +/- 2.47e-11], gradient norm < 1e-10, negative directions 1.
+PASS  E(Y) > 287.30267 for G_Z(Y) <= 0.2400.
+Checking center 209
+PASS  E = [287.3096117594 +/- 2.65e-11], gradient norm < 1e-10, negative directions 2.
+PASS  E(Y) > 287.30267 for G_Z(Y) <= 0.2500.
+PASS local in 80.1 seconds
+
+Running g++ -std=c++20 -O3 census/cover.cpp -o /tmp/tmpcn7dsojz/cover
+
+Running /tmp/tmpcn7dsojz/cover graph/h6.txt
+root codes 27462
+nodes 1392854 leaves 27462 matched 271
+
+Running /tmp/tmpcn7dsojz/cover degree4 /tmp/tmpcn7dsojz/degree4.codes
+degree4 nodes 622558 leaves 10994 codes 1416
+
+Running /tmp/tmpcn7dsojz/cover degree7 /tmp/tmpcn7dsojz/degree7.codes
+degree7 nodes 2412403 leaves 38297 codes 2784
+
+Running /tmp/tmpcn7dsojz/cover face4 /tmp/tmpcn7dsojz/face4.codes
+face4 nodes 5402873 leaves 64146 codes 8107
+
+Running /tmp/tmpcn7dsojz/cover face5 /tmp/tmpcn7dsojz/face5.codes
+face5 nodes 5112625 leaves 12870 codes 1311
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/reuse.py /tmp/tmpcn7dsojz
+degree4 343 excluded of 1416
+degree7 342 excluded of 2784
+face4 1300 excluded of 8107
+face5 0 excluded of 1311
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/pentagon.py /tmp/tmpcn7dsojz
+Single pentagon, all degrees 5 and 6: 1300 excluded of 1311 using 1088 sets of factors
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/fans.py /tmp/tmpcn7dsojz
+Pentagon 72 minimum fan surplus 0.0089925914692823
+Pentagon 99 minimum fan surplus 0.009686924012762539
+Pentagon 100 minimum fan surplus 0.013281585606249533
+Pentagon 103 minimum fan surplus 0.0050718968144337125
+Pentagon 107 minimum fan surplus 0.005086925956019401
+Pentagon 110 minimum fan surplus 0.0019482863038754788
+Pentagon 185 minimum fan surplus 0.010480806862735328
+Pentagon 186 minimum fan surplus 0.005901066761166416
+Pentagon 187 minimum fan surplus 0.004175189818270952
+Pentagon 189 minimum fan surplus 0.001160380145480012
+Pentagon 285 minimum fan surplus 0.0034344421414945737
+Every single pentagon case with all contact degrees 5 and 6 is excluded.
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_exclusions.py ordinary
+Remaining graph IDs [4, 7, 27, 32, 39, 46, 81, 82, 112, 122, 150, 159, 161, 178, 209, 244, 245]
+ordinary graph cells excluded 254 of 271
+Minimum surplus in units of 10^-9, rounded down 122141
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_split.py
+Row 4 8 14 side 0 lower surplus 439669 nanounits
+Row 4 8 14 side 1 lower surplus 948125 nanounits
+
+Running $HOME/Desktop/N27/.venv/bin/python -B census/deletions.py
+single deletions ruled out: 11795 of 20325, all 75 ruled out for 4 graphs
+PASS graph in 45.6 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_barrier.py
+Energy upper numerator 287302515229332130726230377088947491 denominator 1000000000000000000000000000000000
+Dot product radius upper numerator 500000004413880475010000000000 denominator 100000000000000000000000000000000
+All degrees verified. Tail starts at 1800
+Energy upper numerator 287296870788075835979948978519480731 denominator 1000000000000000000000000000000000
+Dot product radius upper numerator 5000000004413880475010000000000 denominator 100000000000000000000000000000000
+Gram sum lower bound in micro-units 190668
+Projection lower bound in micro-units 21176
+All degrees verified. Tail starts at 1800
+Energy upper numerator 287300733098042590741823665122910929 denominator 1000000000000000000000000000000000
+Gram sum lower bound in micro-units 287180
+All degrees verified. Tail starts at 1800
+
+Running $HOME/Desktop/N27/.venv/bin/python -B rank/check.py
+barrier (6, 11, 16, 12): rank inequality violated by factor > 17.578.
+outer (6, 11, 16, 12): rank inequality violated by factor > 1.473.
+barrier209 (14, 15, 22, 25): rank inequality violated by factor > 1.219.
+PASS methods in 8.6 seconds
+
+Running $HOME/Desktop/N27/.venv/bin/python -B zonal/gap_check.py 890 950
+Trial configuration [287.3026150330391686975000246993778 +/- 9.32e-32]
+Lower bound 11487171332989521/40000000000000 = 287.17928332473804     budget 0.123332675261975
+Excluded 239/500 68/125 margin 0.10112616912124402 grid 16
+Excluded 68/125 143/250 margin 0.02254570636906667 grid 16
+Excluded 143/250 581/1000 margin 0.00010885399761934698 grid 16
+Cutoff 0.890, d in [0.887, 0.905], margin 0.0001472
+Cutoff 0.890, d in [0.905, 0.945], margin 0.0050989
+Cutoff 0.890, d in [0.945, 1.005], margin 0.0056497
+Cutoff 0.890, d in [1.005, 1.045], margin 0.0123615
+Cutoff 0.890, d in [1.045, 1.085], margin 0.0030266
+Cutoff 0.890, d in [1.085, 1.095], margin 0.0004956
+Cutoff 0.950, d in [0.780, 0.790], margin 0.0126430
+Cutoff 0.950, d in [0.790, 0.810], margin 0.0185553
+Cutoff 0.950, d in [0.810, 0.860], margin 0.0418990
+Cutoff 0.950, d in [0.860, 0.960], margin 0.0284023
+Cutoff 0.950, d in [0.960, 1.060], margin 0.0252145
+Cutoff 0.950, d in [1.060, 1.160], margin 0.0284863
+Cutoff 0.950, d in [1.160, 1.220], margin 0.0085162
+
+Running $HOME/Desktop/N27/.venv/bin/python -B graph/check_exclusions.py initial delaunay
+initial graph cells excluded 177 of 271
+Minimum surplus in units of 10^-9, rounded down 658083
+Excluded graph IDs [89, 207, 229, 233, 234, 237, 242, 243]
+delaunay graph cells excluded 8 of 271
+Minimum surplus in units of 10^-9, rounded down 903863
+PASS extra in 8.0 seconds
+Requested checks passed in 153.9 seconds.
+The remaining graph cover and global localization are open.
