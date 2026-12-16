@@ -1,0 +1,164 @@
+{
+  "7": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "ad7"
+    ]
+  },
+  "15": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "ad15"
+    ]
+  },
+  "30": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "ad30"
+    ]
+  },
+  "73": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "ad73"
+    ]
+  },
+  "78": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "deep78"
+    ]
+  },
+  "106": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "deep106"
+    ]
+  },
+  "241": {
+    "direct": true,
+    "covers": [],
+    "steps": [
+      "deep241"
+    ]
+  },
+  "3": {
+    "direct": false,
+    "covers": [
+      "outside3_0"
+    ],
+    "steps": [
+      "ag3",
+      "rb3",
+      "rc3"
+    ]
+  },
+  "5": {
+    "direct": false,
+    "covers": [
+      "outside5_0"
+    ],
+    "steps": [
+      "ag5",
+      "ra5"
+    ]
+  },
+  "6": {
+    "direct": false,
+    "covers": [
+      "outside6_3"
+    ],
+    "steps": [
+      "ag6",
+      "rb6",
+      "rc6",
+      "rd6",
+      "z6_0"
+    ]
+  },
+  "12": {
+    "direct": false,
+    "covers": [
+      "outside12_167"
+    ],
+    "steps": [
+      "ag12",
+      "rb12",
+      "rc12",
+      "rd12"
+    ]
+  },
+  "14": {
+    "direct": false,
+    "covers": [
+      "outside14_167",
+      "outside14_3"
+    ],
+    "steps": [
+      "ag14",
+      "rb14",
+      "rb214",
+      "rd14",
+      "z14_4",
+      "x14_4"
+    ]
+  },
+  "20": {
+    "direct": false,
+    "covers": [
+      "outside20_167"
+    ],
+    "steps": [
+      "ag20",
+      "rb20",
+      "rc20"
+    ]
+  },
+  "21": {
+    "direct": false,
+    "covers": [
+      "outside21_0",
+      "outside21_167",
+      "outside21_215"
+    ],
+    "steps": [
+      "ag21",
+      "rb21",
+      "rc21"
+    ]
+  },
+  "74": {
+    "direct": false,
+    "covers": [
+      "outside74_198",
+      "outside74_3",
+      "outside74_302"
+    ],
+    "steps": [
+      "ag74",
+      "rb74",
+      "rc74",
+      "rd74"
+    ]
+  },
+  "113": {
+    "direct": false,
+    "covers": [
+      "outside113_0",
+      "outside113_215"
+    ],
+    "steps": [
+      "ag113",
+      "rb113",
+      "rb2113",
+      "rd113",
+      "z113_0"
+    ]
+  }
+}

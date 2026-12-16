@@ -129,11 +129,23 @@ def deletion():
 
 def spectra():
     py("radial/replay.py")
-    py("spectrum/replay.py", "--jobs", str(JOBS))
+    if stage == "spectra":
+        py("spectrum/replay.py", "--jobs", str(JOBS))
+
+
+def seven():
+    py("endgame/verify.py", "--jobs", str(JOBS))
+
+
+def incidence():
+    # The driver regenerates and checks the spectrum receipt, including the census.
+    py("corona/driver.py", "--jobs", str(JOBS))
 
 
 def extensions():
     py("deletion/critical.py", str(JOBS))
+    py("multiple/pair.py")
+    py("multiple/cover.py", "--jobs", str(min(JOBS, 6)))
     py("budget/reduced.py", str(JOBS))
     py("rigidity/audit.py")
 
@@ -177,6 +189,8 @@ if __name__ == "__main__":
             valence,
             deletion,
             spectra,
+            seven,
+            incidence,
             pilot,
             extensions,
             methods,
@@ -206,4 +220,4 @@ if __name__ == "__main__":
         print(
             "PASS  Triangular H, and one quadrilateral when H or a hull triangulation has all degrees 5 and 6."
         )
-    print("The general quadrilateral case remains open.")
+    print("The one- through six-quadrilateral cases are not fully settled.")

@@ -1,0 +1,229 @@
+Worldstream, 16 December 2026
+. .tools/env
+python -Bu multiple/cover.py --jobs 4
+Wall 110.494 s, user CPU 354.711 s, system CPU 2.034 s
+
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS long all 22 price ceilings
+PASS tip all 22 price ceilings
+Mask 74
+Mask 14
+Mask 113
+Mask 6
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+Face leaves 2381959
+COST 14 -0.0007842189236768242
+Face leaves 2809260
+COST 113 -0.000241620599424806
+Face leaves 2056667
+COST 74 -0.01323402492679387
+Face leaves 1800690
+COST 6 -0.001538338781611667
+Face leaves 2372388
+COST 14 -0.0013234021839576685
+Face leaves 2780725
+COST 113 -0.005522872823367213
+Face leaves 1991084
+COST 74 -0.01691206990879022
+Face leaves 2804257
+COST 6 5.189964820291253
+G ceiling ag6 519/100
+PASS simultaneous quadratic matrix of order 351
+Face leaves 3460339
+COST 14 5.064277724393523
+G ceiling ag14 1013/200
+PASS simultaneous quadratic matrix of order 351
+Face leaves 3884672
+COST 113 4.729884560696993
+G ceiling ag113 473/100
+Face leaves 2140163
+COST 74 -0.022252489944815417
+PASS simultaneous quadratic matrix of order 351
+Face leaves 3013270
+COST 74 4.40722975952928
+G ceiling ag74 551/125
+PASS simultaneous quadratic matrix of order 351
+Face leaves 4882564
+COST 14 3.7395361396627997
+G ceiling rb14 187/50
+PASS simultaneous quadratic matrix of order 351
+Face leaves 3924110
+COST 6 3.285634464380917
+G ceiling rb6 1643/500
+Face leaves 6146190
+COST 113 3.9444845393925148
+G ceiling rb113 789/200
+PASS simultaneous quadratic matrix of order 351
+PASS simultaneous quadratic matrix of order 351
+Face leaves 4932180
+COST 74 3.1897095609906803
+G ceiling rb74 319/100
+PASS simultaneous quadratic matrix of order 351
+Face leaves 8193850
+COST 14 2.698828819555894
+G ceiling rb214 2699/1000
+Face leaves 5903406
+COST 6 2.5425154901572906
+G ceiling rc6 2543/1000
+PASS simultaneous quadratic matrix of order 351
+PASS simultaneous quadratic matrix of order 351
+Face leaves 8783714
+COST 113 2.7251158751684854
+G ceiling rb2113 1363/500
+PASS simultaneous quadratic matrix of order 351
+Face leaves 6118329
+COST 74 2.3161633490217386
+G ceiling rc74 2317/1000
+PASS simultaneous quadratic matrix of order 351
+Face leaves 7222948
+COST 6 2.256631599657498
+G ceiling rd6 2257/1000
+PASS simultaneous quadratic matrix of order 351
+Face leaves 8882706
+COST 14 2.6208221184811142
+G ceiling rd14 2621/1000
+PASS simultaneous quadratic matrix of order 351
+Face leaves 7422177
+COST 74 1.8229684325344124
+G ceiling rd74 1823/1000
+Mask 21
+Face leaves 9281435
+COST 113 2.621580999042881
+G ceiling rd113 1311/500
+PASS simultaneous quadratic matrix of order 351
+Face leaves 1969195
+COST 21 -0.025721216718406728
+Face leaves 7264465
+COST 6 2.1400763149144226
+G ceiling z6_0 2141/1000
+Chord ceilings as grid indices 6 {3: 21, 167: 21}
+PASS simultaneous quadratic matrix of order 351
+Face leaves 7705425
+COST 14 2.416143690075639
+G ceiling z14_4 2417/1000
+PASS simultaneous quadratic matrix of order 351
+Face leaves 1950379
+COST 21 -0.03279775677815021
+Face leaves 10395842
+COST 113 2.3220352747039152
+G ceiling z113_0 2323/1000
+Chord ceilings as grid indices 113 {0: 18, 260: 18, 215: 17, 302: 17}
+Face leaves 2091002
+COST 21 -0.020846933642210096
+Face leaves 9610153
+COST 14 2.3562721892572505
+G ceiling x14_4 2357/1000
+Chord ceilings as grid indices 14 {167: 19, 198: 19, 3: 22}
+Mask 12
+Face leaves 3686362
+COST 21 4.513000427279015
+G ceiling ag21 2257/500
+PASS simultaneous quadratic matrix of order 351
+Face leaves 5085035
+Face leaves 6886720
+COST 6 2.065678110100135
+G ceiling last6_0 1033/500
+PASS mask 6 above .993 using the auxiliary pair comparison.
+Mask 3
+COST 113 -0.002329774546466932
+PASS mask 113 with the quadratic price.
+Mask 20
+Face leaves 1613518
+COST 12 -0.014079086050950646
+Face leaves 1287381
+COST 3 -0.0357317879038025
+Face leaves 1390729
+COST 20 -0.019087758855663703
+Face leaves 5256777
+COST 21 2.5074338732177335
+G ceiling rb21 627/250
+Face leaves 2478253
+COST 12 5.123621639161343
+G ceiling ag12 1281/250
+PASS simultaneous quadratic matrix of order 351
+PASS simultaneous quadratic matrix of order 351
+Face leaves 1924560
+COST 3 4.295726823122041
+G ceiling ag3 537/125
+Face leaves 2385734
+COST 20 5.663379451364809
+G ceiling ag20 708/125
+PASS simultaneous quadratic matrix of order 351
+PASS simultaneous quadratic matrix of order 351
+Face leaves 3606709
+COST 12 2.8483195269917676
+G ceiling rb12 2849/1000
+Face leaves 4124744
+COST 20 2.6749619027246383
+G ceiling rb20 107/40
+PASS simultaneous quadratic matrix of order 351
+PASS simultaneous quadratic matrix of order 351
+Face leaves 4952284
+COST 3 2.176475287759247
+G ceiling rb3 2177/1000
+Face leaves 6256166
+COST 21 1.5373967559025818
+G ceiling rc21 769/500
+Mask 5
+PASS simultaneous quadratic matrix of order 351
+Face leaves 1384310
+COST 5 -0.026737784477584303
+Face leaves 4973596
+COST 20 1.8933916102004311
+G ceiling rc20 947/500
+Mask 7
+Face leaves 4565391
+COST 12 2.137037997704145
+G ceiling rc12 1069/500
+PASS simultaneous quadratic matrix of order 351
+Face leaves 4424824
+COST 3 1.430925510328297
+G ceiling rc3 1431/1000
+Mask 15
+Face leaves 2784174
+COST 5 4.128139395308841
+G ceiling ag5 4129/1000
+Face leaves 1970004
+COST 7 -5.9354033582676924e-05
+Mask 30
+PASS simultaneous quadratic matrix of order 351
+Face leaves 2102941
+COST 15 -0.00703515419229414
+Mask 73
+Face leaves 4764205
+COST 12 1.7358192898061346
+G ceiling rd12 217/125
+Mask 78
+Face leaves 2415057
+COST 30 -0.0061127055606703985
+Mask 106
+Face leaves 1662018
+COST 73 -0.0006565172188719073
+Mask 241
+Face leaves 3933875
+COST 5 1.3550218750352652
+G ceiling ra5 339/250
+Face leaves 2824578
+COST 78 -0.0004482075316681881
+Face leaves 2954505
+COST 106 -0.00021347585975686322
+Face leaves 3688756
+COST 241 -0.000806045602948179
+Additional complete exclusions 195 still restricted 10
+Outstanding masks [14, 49, 97, 145, 266, 328, 352, 518, 644, 656]

@@ -1,0 +1,13 @@
+Worldstream, 16 December 2026
+. .tools/env
+taskset -c 10,11 python -Bu multiple/pair.py
+Wall 30.862 s, user CPU 37.914 s, system CPU 0.424 s
+
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS half price on each of two critical chords.
+E = [287.30261503303916309139418675385828362415555108978236559549901822649696716453193940139865631103931857127800245268 +/- 4.82e-112]
+PASS  Face signs, minimum chord > 0.683, axial moment in (8.97,9), 50 faces.
+PASS  Scalar force inequalities, single0.90_1.0220625 chords through D=4831/10000.
+PASS  Basis and polynomial corrections.
+PASS  single0.90_1.0220625 stationary comparison, 19/40 < D <= 4831/10000, gamma=386869599561/1000000000000.

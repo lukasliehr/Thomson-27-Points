@@ -12,7 +12,7 @@ The old 27-point plan called for eliminating row 209 and localizing 161. Both ob
 
 ## Exact remaining domain
 
-The [count file](residual.txt) has 1,042 joint rows. For each of 13 parent valence pairs, regenerate \(T\) via the [canonical disk recursion](valence/census.cpp). There are 1,688,179 complete codes in total. For \(D\subset E(T)\) the long edges, set \(H=T\setminus D\). A necessary condition is a matching of size \(1\) through \(7\) in the cubic dual. At every vertex \(i\), let \(y_i\) count incident long edges and \(x_i\) count incident triangles whose opposite edge is long. Require
+The [current count file](corona/profiles.txt) has 291 joint rows and 56 distinct contact profiles. The earlier 1,042 rows in residual.txt are an intermediate cover. For each of 13 parent valence pairs, regenerate \(T\) via the [canonical disk recursion](valence/census.cpp). There are 1,688,179 complete codes in total. For \(D\subset E(T)\) the long edges, set \(H=T\setminus D\). A necessary condition is a matching of size \(1\) through \(6\) in the cubic dual. At every vertex \(i\), let \(y_i\) count incident long edges and \(x_i\) count incident triangles whose opposite edge is long. Require
 \[
  d_i=\deg_T(i)-y_i,\qquad g_i=x_i+y_i,\qquad
  \sum_i x_i=\sum_i y_i=2|D|.
@@ -20,6 +20,12 @@ The [count file](residual.txt) has 1,042 joint rows. For each of 13 parent valen
 Here \(g_i\) counts quadrilateral corners. Check the [link inequalities](links/README.md), contact counts and valence counts against the joint file. An additional [single-deletion check](deletion/README.md) covers the entire 271-parent class when \(|D|=1\). The one-quad computations for \(H\) and for \(T\) have different degree hypotheses.
 
 Every dot interval used for a partial graph must be valid in **every** completion under consideration. The [new common-contact bounds](geometry3/README.md) are particularly effective. For a known nonedge, upper bounds of 0.29195, 0.5198 and 0.5904875 apply for no common contacts, one common contact, and two adjacent common contacts respectively. With three, the earlier lens argument gives chord at least 1.056. When counting a subset of common neighbors, one may use them for a lower dot bound. Their number alone does not give an upper bound on the number of common contacts unless the other candidates have been accounted for.
+
+## The new global reductions
+
+The [marked-vertex inequalities](radial/README.md) exclude contact degree three. The [histogram of degrees on the 50 triangles](spectrum/README.md) prices large families without placing any long side. [Cyclic word inequalities](wedge/README.md) and the [full enumeration](endgame/README.md) settle \(q=7\). The [remaining domain](corona/open.zlib) follows from the [joint incidence test](corona/README.md). Every occurrence of a degree-seven hull vertex now requires a long spoke when \(q\ge4\). Conversely that vertex may never be opposite a long edge. At a degree-four vertex long spokes are impossible.
+
+At \(q=6\) the count list still permits 19 rows. An efficient search starts by removing any edge unavailable at either endpoint or either opposite vertex. The next step is to grow the role counts and cyclic word of a partial matching incrementally, as in the seven-deletion calculation. Each selected edge modifies only four records. Retain the checked profile bounds as an outer cover and optimize new inequalities on the remaining word distributions.
 
 ## Stage 1. Price each deletion count on a whole parent
 
@@ -43,7 +49,7 @@ A useful search loop fits a new harmonic inequality to a minimizing mask or seve
 
 ## Stage 3. Add angle terms without introducing a mask enumeration
 
-The following identity is exact. Its implementation on whole families is still proposed. Fix all harmonic coefficients, angle multipliers and shared-edge transfers before choosing the mask. Obtain a lower bound \(b_f(0)\) on each all-short face and \(b_f(e)\) when only side \(e\) is long. No other state occurs. The sum of the selected lower bounds is
+The following identity is exact. The face histogram and cyclic-word tests already exploit special cases of it. The general construction with graph-specific factors remains useful. Fix all harmonic coefficients, angle multipliers and shared-edge transfers before choosing the mask. Obtain a lower bound \(b_f(0)\) on each all-short face and \(b_f(e)\) when only side \(e\) is long. No other state occurs. The sum of the selected lower bounds is
 \[
  \sum_f b_f(0)+\sum_{e\in D}\sum_{f\ni e}[b_f(e)-b_f(0)] .
 \]

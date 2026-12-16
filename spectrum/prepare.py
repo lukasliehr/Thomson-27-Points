@@ -6,11 +6,7 @@ from replay import ROOT, HERE, run, expected, price, classproof
 
 
 def prepare():
-    initial = {
-        k: v
-        for k, v in json.loads((HERE / "selection.json").read_text()).items()
-        if k[0] in "mn" and k not in ("m30", "m02")
-    }
+    initial = json.loads((HERE / "initial.json").read_text())
     assert len(initial) == 11
     dest = ROOT / "tmp/v4/frequencies"
     dest.mkdir(parents=True, exist_ok=True)
