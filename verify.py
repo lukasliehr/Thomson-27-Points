@@ -119,13 +119,17 @@ def stationary():
 
 def valence():
     py("valence/replay.py")
-    py("hulls/census.py", "--jobs", str(JOBS))
 
 
 def deletion():
     py("deletion/sweep.py", str(JOBS))
     py("deletion/close.py", str(JOBS))
     py("hulls/residual.py")
+
+
+def spectra():
+    py("radial/replay.py")
+    py("spectrum/replay.py", "--jobs", str(JOBS))
 
 
 def extensions():
@@ -172,6 +176,7 @@ if __name__ == "__main__":
             stationary,
             valence,
             deletion,
+            spectra,
             pilot,
             extensions,
             methods,

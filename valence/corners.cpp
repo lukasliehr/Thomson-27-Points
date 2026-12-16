@@ -21,7 +21,7 @@ constexpr int K = 4;
 constexpr i64 A = 1000000000000;
 using u64 = uint64_t;
 struct Bound {
-  const i64 *T, *V, *Y, *p, *labels, *pattern;
+  const i64 *T, *V, *Y, *p, *labels, *pattern, *fees;
   const i64 den = 2LL * 1000000 * G * G;
   int classes, nlab, ntr, ww, M2;
   i64 tol;
@@ -79,7 +79,7 @@ struct Bound {
       i64 v = g[0][5 + 4 * c[1] + c[2]] + g[1][5 + 4 * c[2] + c[0]] +
               g[2][5 + 4 * c[0] + c[1]];
       v -= side[0][c[0]] + side[1][c[1]] + side[2][c[2]];
-      m = min(m, v);
+      m = min(m, v - fees[t]);
     }
     return m + score;
   }
@@ -116,11 +116,13 @@ struct Bound {
   }
 };
 extern "C" int verify(const i64 *T, const i64 *V, const i64 *Y, const i64 *grid,
-                      const i64 *labels, const i64 *pattern, int classes,
-                      int rows, int ntr, int ww, int M2, i64 tol, u64 *leaves,
-                      i64 *minp) {
+                      const i64 *labels, const i64 *pattern, const i64 *fees,
+                      int classes, int rows, int ntr, int ww, int M2, i64 tol,
+                      u64 *leaves, i64 *minp) {
   assert((ww == 0 || ww == 1) && classes >= 1 && classes <= 4 && ntr >= 1 &&
          rows >= 1 && tol > 0 && tol < S && M2 > 0 && M2 < 2000);
+  for (int j = 0; j < ntr; j++)
+    assert(fees[j] >= -16 * S && fees[j] <= 16 * S);
   for (int i = 0; i < 3 * ntr; i++)
     assert(pattern[i] >= 0 && pattern[i] < classes);
   for (int a = 0; a < classes; a++) {
@@ -143,8 +145,9 @@ extern "C" int verify(const i64 *T, const i64 *V, const i64 *Y, const i64 *grid,
     for (int j = 1; j < 21; j++)
       assert(-16 * S <= h[j] && h[j] <= 16 * S);
   }
-  Bound o{T,       V,    Y,   grid, labels, pattern, 2LL * 1000000 * G * G,
-          classes, rows, ntr, ww,   M2,     tol};
+  Bound o{
+      T,       V,    Y,   grid, labels, pattern, fees, 2LL * 1000000 * G * G,
+      classes, rows, ntr, ww,   M2,     tol};
   bool ok = o.visit(ww * (G + 1), 0, 0, G);
   *leaves = o.leaves;
   *minp = o.smallest;
