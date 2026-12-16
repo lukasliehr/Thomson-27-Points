@@ -1,0 +1,13 @@
+0 0 nodes 426015 leaves 8790 outputs 271
+Checked 1000 elapsed 130.4
+Checked 2000 elapsed 293.2
+Checked 3000 elapsed 435.5
+Checked 4000 elapsed 593.2
+Checked 5000 elapsed 749.8
+Checked 6000 elapsed 948.1
+Checked 7000 elapsed 1138.9
+Checked 8000 elapsed 1295.2
+Checked 9000 elapsed 1446.1
+Checked 10000 elapsed 1608.4
+Minimum numerator 74875873 out of 2000000000000 on 82 4 26 206 255 303
+PASS. Out of 10409 scalar comparisons passed 10369 remaining 40 elapsed 1650.09 seconds.
