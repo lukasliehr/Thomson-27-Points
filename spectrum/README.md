@@ -41,3 +41,9 @@ python -B spectrum/refit.py 22 m
 python -B spectrum/refit.py 22 n m
 python -B spectrum/train.py 22 c 3
 ~~~
+
+## Optional full screening pass
+
+[sweep.py](sweep.py) starts at the 96,443 survivors of this stage and runs the [shared harmonic screen](../hulls/README.md) at degree nine, rank nine, 24 chord pieces and 640 iterations. The [22-worker run](../logs/progress/sweep.txt) took 2,162.33 seconds. [screened.zlib](screened.zlib) uses the same remaining-size bits as the first receipt. Replay checks the masks by regenerating proposals and passing them through the integer verifier. Stronger exclusions pass as well. If a changed proposal generator fails on any previously excluded size, replay fails. The numerical fit and the receipt in isolation have no proof authority.
+
+Run **python -B verify.py screen --jobs 22** and **python -B spectrum/intersect.py** after the core tests. [The combined counts](../logs/progress/intersect.txt) distinguish the intermediate list before the last 671 representatives from the final union after removing size six.

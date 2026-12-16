@@ -1,0 +1,84 @@
+Batch 13 0 16 excluded 0 elapsed 6.03
+Parent 13 16 16 0 0 7 12 16 16 16
+Batch 03 0 100 excluded 4 elapsed 8.71
+Parent 03 100 96 1 31 54 69 89 93 96
+Batch 00 0 270 excluded 16 elapsed 16.23
+Parent 00 270 254 0 206 222 236 243 248 254
+Batch 10 0 1207 excluded 120 elapsed 43.59
+Parent 10 1207 1087 411 522 643 800 939 1027 1087
+Batch 30 0 1443 excluded 601 elapsed 67.01
+Parent 30 1443 842 40 59 115 203 397 647 842
+Batch 01 0 1536 excluded 59 elapsed 96.5
+Batch 01 1536 448 excluded 40 elapsed 106.19
+Parent 01 1984 1885 999 1174 1362 1563 1716 1820 1885
+Batch 20 0 1536 excluded 143 elapsed 156.01
+Batch 20 1536 644 excluded 370 elapsed 165.26
+Parent 20 2180 1667 229 330 511 781 1105 1421 1667
+Batch 31 0 1536 excluded 14 elapsed 201.88
+Batch 31 1536 1199 excluded 109 elapsed 235.99
+Parent 31 2735 2612 263 452 803 1303 1907 2369 2612
+Batch 02 0 1536 excluded 89 elapsed 286.69
+Batch 02 1536 1536 excluded 114 elapsed 330.27
+Batch 02 3072 1536 excluded 104 elapsed 374.46
+Batch 02 4608 800 excluded 85 elapsed 403.43
+Parent 02 5408 5016 1610 2157 2837 3556 4142 4658 5016
+Batch 11 0 1536 excluded 77 elapsed 442.71
+Batch 11 1536 1536 excluded 37 elapsed 477.7
+Batch 11 3072 1536 excluded 20 elapsed 518.44
+Batch 11 4608 1536 excluded 90 elapsed 568.74
+Batch 11 6144 1536 excluded 81 elapsed 622.39
+Batch 11 7680 1536 excluded 197 elapsed 668.43
+Batch 11 9216 1536 excluded 200 elapsed 714.69
+Batch 11 10752 1536 excluded 639 elapsed 748.56
+Batch 11 12288 1261 excluded 601 elapsed 769.41
+Parent 11 13549 11607 3284 4218 5540 7196 8962 10481 11607
+Batch 22 0 1536 excluded 4 elapsed 802.99
+Batch 22 1536 1536 excluded 31 elapsed 836.92
+Batch 22 3072 1536 excluded 35 elapsed 872.01
+Batch 22 4608 1536 excluded 107 elapsed 902.95
+Batch 22 6144 1536 excluded 9 elapsed 941.19
+Batch 22 7680 1536 excluded 15 elapsed 980.79
+Batch 22 9216 1536 excluded 13 elapsed 1011.7
+Batch 22 10752 1536 excluded 29 elapsed 1046.39
+Batch 22 12288 1361 excluded 143 elapsed 1072.8
+Parent 22 13649 13263 2791 5069 7174 9583 11479 12643 13263
+Batch 21 0 1536 excluded 86 elapsed 1106.08
+Batch 21 1536 1536 excluded 60 elapsed 1138.87
+Batch 21 3072 1536 excluded 15 elapsed 1176.62
+Batch 21 4608 1536 excluded 106 elapsed 1208.44
+Batch 21 6144 1536 excluded 43 elapsed 1249.96
+Batch 21 7680 1536 excluded 132 elapsed 1291.08
+Batch 21 9216 1536 excluded 188 elapsed 1330.21
+Batch 21 10752 1536 excluded 193 elapsed 1370.88
+Batch 21 12288 1536 excluded 89 elapsed 1416.73
+Batch 21 13824 1536 excluded 92 elapsed 1466.05
+Batch 21 15360 1536 excluded 175 elapsed 1504.53
+Batch 21 16896 1536 excluded 207 elapsed 1549.72
+Batch 21 18432 1536 excluded 467 elapsed 1573.61
+Batch 21 19968 1536 excluded 935 elapsed 1595.92
+Batch 21 21504 1536 excluded 869 elapsed 1624.15
+Batch 21 23040 1149 excluded 561 elapsed 1643.76
+Parent 21 24189 19971 2298 3419 5388 8404 12382 16493 19971
+Batch 12 0 1536 excluded 107 elapsed 1674.17
+Batch 12 1536 1536 excluded 43 elapsed 1708.31
+Batch 12 3072 1536 excluded 23 elapsed 1744.68
+Batch 12 4608 1536 excluded 51 elapsed 1782.73
+Batch 12 6144 1536 excluded 177 elapsed 1808.3
+Batch 12 7680 1536 excluded 93 elapsed 1842.03
+Batch 12 9216 1536 excluded 26 elapsed 1867.28
+Batch 12 10752 1536 excluded 21 elapsed 1891.31
+Batch 12 12288 1536 excluded 82 elapsed 1915.37
+Batch 12 13824 1536 excluded 55 elapsed 1941.32
+Batch 12 15360 1536 excluded 84 elapsed 1967.77
+Batch 12 16896 1536 excluded 38 elapsed 1994.11
+Batch 12 18432 1536 excluded 28 elapsed 2015.53
+Batch 12 19968 1536 excluded 114 elapsed 2037.06
+Batch 12 21504 1536 excluded 92 elapsed 2058.95
+Batch 12 23040 1536 excluded 107 elapsed 2083.38
+Batch 12 24576 1536 excluded 251 elapsed 2107.25
+Batch 12 26112 1536 excluded 324 elapsed 2131.69
+Batch 12 27648 1536 excluded 418 elapsed 2156.24
+Batch 12 29184 529 excluded 322 elapsed 2162.17
+Parent 12 29713 27257 5298 8117 11941 16693 21214 24820 27257
+PASS. Parents entering and left, then left per size. 96443 85573 17224 25754 36597 50399 64591 76736 85573
+Remaining digest 993366bc641f2bfcf071903e969cf01b75f9d67bec4969a2ed691c872934f4f6 elapsed 2162.33 seconds.

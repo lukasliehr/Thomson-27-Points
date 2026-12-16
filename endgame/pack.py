@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / "wedge"))
 import api
 
 
-def pack(path, rows, degrees=(5,6)):
+def pack(path, rows, degrees=(5, 6)):
     n = len(rows)
     assert 1 <= n <= 100
     with path.open("w") as f:

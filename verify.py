@@ -142,6 +142,15 @@ def incidence():
     py("corona/driver.py", "--jobs", str(JOBS))
 
 
+def six():
+    py("radial/additional/checks.py")
+    py("endgame/six.py", "--jobs", str(JOBS))
+
+
+def screen():
+    py("spectrum/sweep.py", "--jobs", str(JOBS))
+
+
 def extensions():
     py("deletion/critical.py", str(JOBS))
     py("multiple/pair.py")
@@ -191,6 +200,8 @@ if __name__ == "__main__":
             spectra,
             seven,
             incidence,
+            six,
+            screen,
             pilot,
             extensions,
             methods,
@@ -210,7 +221,16 @@ if __name__ == "__main__":
     for name, fn in checks.items():
         if stage in [name, "all"] or (
             stage == "core"
-            and name not in ("local", "methods", "extra", "bulk", "pilot", "extensions")
+            and name
+            not in (
+                "local",
+                "methods",
+                "extra",
+                "bulk",
+                "pilot",
+                "extensions",
+                "screen",
+            )
         ):
             t = time.monotonic()
             fn()
@@ -220,4 +240,4 @@ if __name__ == "__main__":
         print(
             "PASS  Triangular H, and one quadrilateral when H or a hull triangulation has all degrees 5 and 6."
         )
-    print("The one- through six-quadrilateral cases are not fully settled.")
+    print("The one- through five-quadrilateral cases are not fully settled.")

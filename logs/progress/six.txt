@@ -1,0 +1,189 @@
+2 1 nodes 29278015 leaves 504803 outputs 78787
+Generated 21 78787 3.87 s.
+1 1 nodes 8096615 leaves 74045 outputs 24816
+Generated 11 24816 1.01 s.
+1 2 nodes 54441139 leaves 424119 outputs 164566
+Generated 12 164566 6.69 s.
+2 0 nodes 776867 leaves 23944 outputs 3107
+Generated 20 3107 0.16 s.
+3 0 nodes 910475 leaves 35935 outputs 2796
+Generated 30 2796 0.26 s.
+3 1 nodes 43800914 leaves 1106462 outputs 107546
+Generated 31 107546 7.31 s.
+1 0 nodes 288306 leaves 5593 outputs 1416
+Generated 10 1416 0.05 s.
+0 1 nodes 2355330 leaves 18358 outputs 2784
+Generated 01 2784 0.28 s.
+0 0 nodes 426015 leaves 8790 outputs 271
+Generated 00 271 0.1 s.
+0 2 nodes 24353335 leaves 164676 outputs 12767
+Generated 02 12767 3.25 s.
+0 3 nodes 99055670 leaves 534128 outputs 27108
+Generated 03 27108 14.21 s.
+1 3 nodes 190857137 leaves 1207743 outputs 506930
+Generated 13 506930 23.18 s.
+2 2 nodes 248243489 leaves 4081039 outputs 755285
+Generated 22 755285 32.09 s.
+PASS. All 13 parent profiles, 1688179 codes.
+Entering 00 270
+Entering 01 1984
+Entering 10 1207
+Entering 11 13546
+Entering 20 2180
+Entering 21 23655
+e1a 200531 leaves [-6432, -12882]
+e1b 181403 leaves [-6440, -12881]
+e2b 205482 leaves [-6434, -12884]
+e3a 229912 leaves [-6434, -12884]
+e3b 222315 leaves [-6432, -12881]
+center2a 202860 leaves [-4186, -9661]
+cen3zero 204744 leaves [-8574, -17179]
+more4 137489 leaves [-32196, -53681]
+more7 139461 leaves [-32199, -53686]
+p0 123428 leaves [-32020, -53682]
+p1 104454 leaves [-32176, -53683]
+p2 111744 leaves [-32027, -53664]
+p37 138020 leaves [-32163, -53681]
+L1 136619 leaves [-11268, -22011]
+L2 139157 leaves [-11263, -22007]
+Lone 135692 leaves [-11220, -21985]
+Lz1 172996 leaves [-11259, -22009]
+Qx6bb 144919 leaves [-19326, -40784]
+Qx5bbb 101840 leaves [-42909, -101965]
+Qx4bbb 112445 leaves [-42935, -101973]
+Q46ab 280280 leaves [-4292, -10736]
+Lfinal8 123755 leaves [-13409, -40796]
+tested 100 of 42842 time 9.13351
+tested 500 of 42842 time 25.2889
+tested 1000 of 42842 time 31.4669
+tested 2000 of 42842 time 41.95
+tested 3000 of 42842 time 53.2945
+tested 4000 of 42842 time 59.6774
+tested 5000 of 42842 time 64.1659
+tested 6000 of 42842 time 69.07
+tested 7000 of 42842 time 73.4094
+tested 8000 of 42842 time 77.7312
+tested 9000 of 42842 time 81.5898
+tested 10000 of 42842 time 86.1368
+tested 11000 of 42842 time 90.5197
+tested 12000 of 42842 time 93.3513
+tested 13000 of 42842 time 95.9113
+tested 14000 of 42842 time 98.7344
+tested 15000 of 42842 time 101.64
+tested 16000 of 42842 time 104.518
+tested 17000 of 42842 time 107.873
+tested 18000 of 42842 time 110.113
+tested 19000 of 42842 time 111.755
+tested 20000 of 42842 time 112.973
+tested 21000 of 42842 time 114.055
+tested 22000 of 42842 time 115.281
+tested 23000 of 42842 time 116.572
+tested 24000 of 42842 time 117.895
+tested 25000 of 42842 time 119.02
+tested 26000 of 42842 time 120.128
+tested 27000 of 42842 time 121.258
+tested 28000 of 42842 time 122.368
+tested 29000 of 42842 time 123.374
+tested 30000 of 42842 time 124.176
+tested 31000 of 42842 time 125.012
+tested 32000 of 42842 time 125.829
+tested 33000 of 42842 time 126.61
+tested 34000 of 42842 time 127.474
+tested 35000 of 42842 time 128.416
+tested 36000 of 42842 time 129.321
+tested 37000 of 42842 time 130.192
+tested 38000 of 42842 time 131.067
+tested 39000 of 42842 time 132.019
+tested 40000 of 42842 time 132.844
+tested 41000 of 42842 time 133.623
+tested 42000 of 42842 time 134.399
+0 731162 22648
+1 40252833 426768
+2 705291235 1685095
+3 5337977489 1036069
+4 1102461088 5366
+Initial record digest f28ec02031fbf132227997395f7904dc753a73cccd8c37a1de6a7da1f671cc06
+3175946 matchings, 2809 word distributions from 19567 parents
+D1top 216130 leaves [-37561, -53687]
+D2top 284401 leaves [-12864, -42947]
+D2w 194121 leaves [-16098, -42943]
+D3all 321348 leaves [-16104, -42946]
+D3ex 331686 leaves [-12883, -42944]
+F1a02 213286 leaves [-12867, -37580]
+F1exc 244046 leaves [-12877, -37578]
+F1w56 251281 leaves [-10717, -21473]
+F2exc 404905 leaves [-10736, -21474]
+F2w56 286481 leaves [-10730, -21474]
+F3a03 334463 leaves [-10734, -21469]
+BD1all 231347 leaves [-11806, -26843]
+BD1exc 244435 leaves [-23609, -48310]
+BD1tail 199059 leaves [-11799, -26841]
+BD2all 214169 leaves [-23595, -48299]
+BD2exc 323272 leaves [-11806, -26842]
+BD3all 431462 leaves [-11809, -26843]
+BD3exc 318469 leaves [-23587, -48314]
+B3all 240771 leaves [-23613, -53687]
+B1all 215038 leaves [-23621, -53654]
+B3zero 237473 leaves [-23622, -53669]
+trial26aa 283736 leaves [-12862, -42949]
+trial36aa 275140 leaves [-48302, -102002]
+trial46all 240100 leaves [-19320, -48315]
+Joint rows after supplementary tests 278 [37, 69, 74, 48, 36, 14]
+D1top word distributions 1564 matchings 1072700
+D2top word distributions 825 matchings 417942
+D2w word distributions 799 matchings 409828
+D3all word distributions 403 matchings 206662
+D3ex word distributions 390 matchings 205166
+F1a02 word distributions 385 matchings 200558
+F1exc word distributions 283 matchings 119841
+F1w56 word distributions 277 matchings 117338
+F2exc word distributions 256 matchings 112336
+F2w56 word distributions 254 matchings 110109
+F3a03 word distributions 254 matchings 110109
+BD1all word distributions 253 matchings 109796
+BD1exc word distributions 241 matchings 108741
+BD1tail word distributions 239 matchings 108381
+BD2all word distributions 238 matchings 108339
+BD2exc word distributions 236 matchings 107273
+BD3all word distributions 220 matchings 106299
+BD3exc word distributions 218 matchings 105836
+B3all word distributions 213 matchings 102780
+B1all word distributions 212 matchings 101996
+B3zero word distributions 212 matchings 101996
+trial26aa word distributions 211 matchings 101990
+trial36aa word distributions 211 matchings 101990
+trial46all word distributions 211 matchings 101990
+D2top 101990 803 distinct triangles [534 269] elapsed 3.3877350040711462
+D2top finished 0 4.27 seconds
+D2top finished 1 7.25 seconds
+D2top surviving 4363 quantiles [-0.01476616  0.00277843  0.00599341  0.00848954  0.01100462  0.01314818
+  0.0216534 ]
+B1all 4363 94 distinct triangles [78 16] elapsed 1.056399751920253
+B1all finished 0 1.21 seconds
+B1all finished 1 1.68 seconds
+B1all surviving 3324 quantiles [-0.01579144 -0.00616005 -0.00271506 -0.00141106 -0.00019057  0.00227962
+  0.00888314]
+D1top 3324 132 distinct triangles [108  24] elapsed 1.9644048660993576
+D1top finished 0 2.14 seconds
+D1top finished 1 2.66 seconds
+D1top surviving 2665 quantiles [-0.01589562 -0.00655851 -0.00368361 -0.00097569 -0.00013167  0.00034024
+  0.00119837]
+D2w 2665 117 distinct triangles [96 21] elapsed 1.308149934746325
+D2w finished 0 1.45 seconds
+D2w finished 1 1.96 seconds
+D2w surviving 2622 quantiles [-0.01825798 -0.01154771 -0.00841456 -0.00512638 -0.00266875 -0.00152767
+  0.0025124 ]
+BD3all 2622 105 distinct triangles [87 18] elapsed 1.7875605737790465
+BD3all finished 0 1.95 seconds
+BD3all finished 1 2.4 seconds
+BD3all surviving 2602 quantiles [-0.01613056 -0.00817751 -0.00586469 -0.00344138 -0.00247648 -0.00163279
+  0.00061167]
+F2w56 2602 105 distinct triangles [90 15] elapsed 1.3040968403220177
+F2w56 finished 0 1.48 seconds
+F2w56 finished 1 1.82 seconds
+F2w56 surviving 2602 quantiles [-0.01894884 -0.01167408 -0.008045   -0.00502834 -0.00398037 -0.00284226
+ -0.00022931]
+Remaining by number of four-valent contact vertices [ 522 1878  202]
+Remaining matchings 2602 parents 45 word multisets 21
+PASS. Remaining list digest 859d93c9ae3977c99fb48aebc6375cf3ad7629304a7a8c76d08d7e1cb2ad0fcd
+Elapsed 265.99 seconds including the fresh census.

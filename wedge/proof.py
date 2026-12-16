@@ -164,7 +164,7 @@ def read(J):
     return M, mu, a, b, fee, moves
 
 
-def check(J, lib, tol=(15, 35), verbose=False):
+def check(J, lib, tol=(15, 35), verbose=False, *, grids=None):
     M, mu, a, b, fee, moves = read(J)
     k, prices = price_data(J)
     B = J["B"]
@@ -253,6 +253,8 @@ def check(J, lib, tol=(15, 35), verbose=False):
             )
         if not ok:
             raise ValueError((w, fail))
+        if grids is not None:
+            grids[w] = (C, Y, table, L)
         worst.append(int(fail[8]))
         leaves += int(fail[7])
     return leaves, worst

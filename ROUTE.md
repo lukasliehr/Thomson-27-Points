@@ -12,7 +12,7 @@ The old 27-point plan called for eliminating row 209 and localizing 161. Both ob
 
 ## Exact remaining domain
 
-The [current count file](corona/profiles.txt) has 291 joint rows and 56 distinct contact profiles. The earlier 1,042 rows in residual.txt are an intermediate cover. For each of 13 parent valence pairs, regenerate \(T\) via the [canonical disk recursion](valence/census.cpp). There are 1,688,179 complete codes in total. For \(D\subset E(T)\) the long edges, set \(H=T\setminus D\). A necessary condition is a matching of size \(1\) through \(6\) in the cubic dual. At every vertex \(i\), let \(y_i\) count incident long edges and \(x_i\) count incident triangles whose opposite edge is long. Require
+The [current count file](endgame/through-five.txt) has 264 joint rows and 51 distinct contact profiles. The earlier 1,042 rows in residual.txt are an intermediate cover. For each of 13 parent valence pairs, regenerate \(T\) via the [canonical disk recursion](valence/census.cpp). There are 1,688,179 complete codes in total. For \(D\subset E(T)\) the long edges, set \(H=T\setminus D\). A necessary condition is a matching of size \(1\) through \(5\) in the cubic dual. At every vertex \(i\), let \(y_i\) count incident long edges and \(x_i\) count incident triangles whose opposite edge is long. Require
 \[
  d_i=\deg_T(i)-y_i,\qquad g_i=x_i+y_i,\qquad
  \sum_i x_i=\sum_i y_i=2|D|.
@@ -25,7 +25,7 @@ Every dot interval used for a partial graph must be valid in **every** completio
 
 The [marked-vertex inequalities](radial/README.md) exclude contact degree three. The [histogram of degrees on the 50 triangles](spectrum/README.md) prices large families without placing any long side. [Cyclic word inequalities](wedge/README.md) and the [full enumeration](endgame/README.md) settle \(q=7\). The [remaining domain](corona/open.zlib) follows from the [joint incidence test](corona/README.md). Every occurrence of a degree-seven hull vertex now requires a long spoke when \(q\ge4\). Conversely that vertex may never be opposite a long edge. At a degree-four vertex long spokes are impossible.
 
-At \(q=6\) the count list still permits 19 rows. An efficient search starts by removing any edge unavailable at either endpoint or either opposite vertex. The next step is to grow the role counts and cyclic word of a partial matching incrementally, as in the seven-deletion calculation. Each selected edge modifies only four records. Retain the checked profile bounds as an outer cover and optimize new inequalities on the remaining word distributions.
+The [six-edge proof](endgame/SIX.md) extends this method. After pruning the lists, price each word multiset only once. Then fix one angle slope per vertex and use the actual triple on each face. This retains almost all the computational sharing while exposing conflicts lost in a worst-case price. For the last representatives an affine search suffices. Vary one scalar harmonic polynomial, 27 real angle weights and 75 signed edge quadratics. Each sampled face gives one linear constraint. Recheck the result independently with rational and interval arithmetic. These steps remove all 42,842 parent codes at size six.
 
 ## Stage 1. Price each deletion count on a whole parent
 
@@ -33,7 +33,7 @@ The [shared screening program](hulls/README.md) is implemented. Its input is \(T
 
 On [Worldstream](SERVER.md), the pilot generated all codes and tested all 271 parents with degrees five and six plus 400 codes chosen without replacement from each other profile. It recorded 3,098 complete exclusions among 5,071 tests. For one deletion, the same search priced 4,543 parents successfully. These counts are **separate from** the complete single-deletion proof on the 271 parents. A failure of this cheap inequality is a request for a stronger test.
 
-The [optional full run](hulls/README.md) is ready. The current archive contains the pilot receipts. The full numerical sweep of 1,688,179 parent codes has not been run. In particular there is no claim of an energy exclusion for the untested parents merely because they occur in the census.
+The [optional full run](hulls/README.md) is ready. The [additional degree-nine sweep](logs/progress/sweep.txt) tested all 96,443 codes surviving the first price and marked-star test. The complete census remains available, so no compute-intensive graph proposal is needed at the 1,591,736 codes already excluded. In particular there is no claim of an energy exclusion for the untested parents merely because they occur in the census.
 
 ## Stage 2. Combine multiple inequalities on the matching frontier
 
@@ -67,6 +67,6 @@ For a geometric fallback fix a contact face and use the exact three-dimensional 
 
 The first full core replay took 522.9 seconds on Worldstream with 20 workers. It includes the global geometry, the completed angular and rank exclusions, the interior proof and the enumeration of parents. Discovery of fixed certificates was separate.
 
-The [14-worker pilot](logs/worldstream/hulls.txt) measured sampling costs by profile. For stratum \(s\) with \(N_s\) parents, \(n_s\) tested and \(t_s\) seconds, \(\sum_s t_s N_s/n_s=14{,}997\) seconds, about 4.2 hours. The corresponding child CPU estimate is 193,670 seconds. Applying the same stratification to the number of parents where at least one size failed projects roughly 288,000 parents still needing work. This is a workload estimate from a sample. It has no role in the proof. At those rates a 24-hour total would leave about 0.25 wall seconds per projected unresolved parent on average across the entire machine, including the final difficult cases. That makes additional shared bounds essential.
+The [22-worker screen](logs/progress/sweep.txt) took 2,162 seconds for 96,443 parents. After intersecting all the filters and removing sizes six and seven, the numbers of open parent codes at sizes one through five are 8,473, 20,245, 34,057, 48,925 and 64,048. Their union has 64,364 elements. These are counts of parent codes, not the number of matches under each parent. They are conditional on the corresponding regenerable integer checks and are kept separate from the deterministic census and price stages.
 
-The evidence supports a sub-day **first pass** on this host. There is no defensible 24-hour estimate for the end-to-end proof yet. The decisive measurement will be the number and difficulty of residual families after the second and third stages.
+For the next run, record the number of actual matchings, how many share a word distribution, how many distinct face keys need checking, and the number of final representatives. The size-six calculation shows why counts at the last two stages matter more than the raw number of matching assignments. The one-day goal is still open.
