@@ -1,0 +1,7 @@
+0 0 nodes 426015 leaves 8790 outputs 271
+Automorphism counts {39: 2, 46: 2, 81: 2, 82: 2, 112: 2, 161: 20, 178: 1, 209: 6, 244: 2, 245: 2}
+Assignments 47328 orbits 10447 special 38 remaining 10409
+Scalar 10369 matrix 40 by hull {81: 2, 82: 20, 161: 5, 209: 13}
+Matrix cover {'unsplit': 22, 'nodes': 701, 'leaves': 640, 3072: 60, 'omissions': 1087, 3584: 1}
+Each tree has exact normalized volume 1 including its excluded upper pieces.
+PASS. Final indexing, symmetries and subdivision accounting.

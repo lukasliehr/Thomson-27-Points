@@ -4,6 +4,8 @@
 
 This is a computer-assisted theorem subject to the mathematical arguments here and the successful integer and interval verifications linked below. The entire calculation is invoked by **python -Bu verify.py cap --jobs 24** in the [specified environment](README.md). Every exclusion concerns a necessary condition on a global minimizer. No symmetry, degree pattern, general position or numerical proximity to the reference is assumed.
 
+The [end-to-end transcript](logs/progress/cap.txt) records all 19 stages on Worldstream in 50 min 48.1 s. The [separate indexing audit](audit/README.md) checks the last relabelings and subdivisions by a second implementation.
+
 ## Setting and logical order
 
 Write $X$ for the reference, $Y$ for an arbitrary global minimizer and

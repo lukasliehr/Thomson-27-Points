@@ -2,7 +2,7 @@
 
 **Result.** The computer-assisted proof gives a unique global minimizer up to relabeling and orthogonal transformations. The [last scalar checks](logs/progress/standard.txt) exclude 10,369 representatives and the [matrix checks](logs/progress/matrix.txt) exclude all 40 remaining cases. No case is left open in the argument. Independent review of the mathematics and checkers is welcome.
 
-[Theorem and full proof](PROOF.md) · [Verification on Worldstream](SERVER.md) · [Methods and earlier work](ROUTE.md) · [Last 40 cases](finish/README.md)
+[Proof guide (PDF)](output/pdf/Thomson-27-CAP.pdf) · [Theorem and proof](PROOF.md) · [Verification on Worldstream](SERVER.md) · [Methods and earlier work](ROUTE.md) · [Last 40 cases](finish/README.md)
 
 Consider the Coulomb energy of 27 unit vectors in $\mathbb R^3$,
 $$
@@ -39,7 +39,7 @@ python3 -m venv .venv
 
 Select **cap** explicitly. A successful run must reach the global congruence statement and exit with status zero. The default **core** command stops after the size-six exclusion. The **reduction** command stops at 10,409 representatives. The **finish** command checks only the last scalar and matrix comparisons, conditional on that list.
 
-The proof inputs and [driver](verify.py) are published in [commit 2c9488e](https://github.com/lukasliehr/Thomson-27-Points/commit/2c9488e087cc73d91f3a7dcb210150aadea1961c). The separate checks have passed. A single fresh run from that snapshot is in progress.
+The proof inputs and [driver](verify.py) are published in [commit 2c9488e](https://github.com/lukasliehr/Thomson-27-Points/commit/2c9488e087cc73d91f3a7dcb210150aadea1961c). The [fresh end-to-end replay](logs/progress/cap.txt) passed all 19 stages in **50 min 48.1 s** on Worldstream with 24 workers. That wall time includes the regenerated graph proposals and the verification of the supplied certificates. It excludes the original discovery of the fixed certificates.
 
 ## The finite reduction
 
@@ -63,6 +63,8 @@ The [main proof](PROOF.md) is a guide to the mathematical lemmas and their exact
 The [15- and 16-point proofs](references/README.md) motivate treating local rigidity separately from a global combinatorial exclusion. A useful additional freedom at 27 points is to distribute information between triangles sharing an edge. Assign one angular coefficient to each vertex and a signed polynomial to each side. Around any vertex the angles sum to $2\pi$, and the side polynomial is used with opposite signs in the two incident triangles. A bound can therefore combine harmonic squares, the angles and these signed polynomials without penalizing a real configuration for the extra terms.
 
 A fixed triangulation has just 50 faces. Each face can have all short sides or one of its three sides long. Thus one set of coefficients needs at most 200 three-variable minima to test every proposed matching on that triangulation, regardless of the number of placements. The [family verifier](frontier/certify.py) sums the appropriate 50 minima for each assignment. The [last comparison](finish/README.md) retains the full matrix of harmonic coefficients and subdivides selected chord intervals when a single comparison is too weak.
+
+An [optional indexing audit](audit/README.md) independently reconstructs the symmetry classes of the last 47,328 cases and accounts for the complete volume of every subdivision tree. It assumes the actual inequalities, which the full run checks.
 
 ## Checking conventions
 
@@ -92,3 +94,5 @@ A fixed triangulation has just 50 faces. Each face can have all short sides or o
 | **finish** | Verify all individual scalar witnesses and the 40 matrix covers |
 
 The fitting programs have [additional dependencies](requirements-search.txt). The proof check does not need them. The [earlier note](output/pdf/Thomson-27-v3.pdf), [older reduction](README-v2.md) and [original plan](ROUTE-v2.md) report intermediate results. Optional pilot and screening experiments in the repository are outside the proof chain.
+
+To rebuild the [illustrated proof guide](output/pdf/Thomson-27-CAP.pdf) use [paper/cap.py](paper/cap.py), [the paper dependencies](paper/requirements.txt) and DejaVu fonts in the Debian system paths.
