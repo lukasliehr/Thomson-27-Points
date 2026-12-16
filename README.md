@@ -24,6 +24,10 @@ For a different minimizer one must therefore have
 * The [new geometry](geometry3/README.md) bounds nonedge chords strictly above 1.190 for zero common contacts, 0.980 for one, and 0.905 for two adjacent common contacts.
 * [The remaining list](endgame/through-five.txt) contains 264 joint count profiles and 51 distinct contact count profiles. Each line is \(n_3,n_4,n_5,n_6,n_7,q,p,a,b\), with contact degree counts, quadrilaterals, pentagons and hull counts at degrees four and seven. These are necessary conditions. Neither geometric realizability nor existence of a counterexample is asserted.
 
+## Current finite cover
+
+[An exhaustive matching pass](frontier/README.md) tests all five remaining sizes. Of 12,015,792,643 eligible leaves, 2,349,074 survive the first word, triangle and marked-vertex comparisons. They lie on 21,545 parent codes and reduce by explicitly checked permutations to **2,034,058 representatives**. All 160 sampled representatives passed the fixed scalar test. Global optimality remains open until the rest are covered. [The precise remaining lists](frontier/README.md) are included for further work.
+
 ## The six-quadrilateral calculation
 
 The [six-quadrilateral proof](endgame/SIX.md) prices a matching using the cyclic order of faces at each vertex. Out of 7,186,713,807 tested matchings, 3,175,946 survive the first inequalities. Those have only 2,809 distinct multisets of cyclic words. Further prices and a direct comparison on the actual triangular faces leave 2,602 matchings. Permutations reduce them to 671 representatives. A scalar harmonic polynomial, an angle coefficient at every vertex and a signed quadratic on every edge then settle each representative. The smallest checked surplus over 287.302616 exceeds 0.000004.
@@ -60,6 +64,8 @@ python3 -m venv .venv
 .venv/bin/python -B verify.py core --jobs 20
 ```
 
+The [combined core replay](logs/progress/core-v4.txt) passed in **738.3 seconds** with 24 workers, including the complete six- and seven-quadrilateral exclusions. The [subsequent matching pass](logs/progress/frontier.txt) took 185.98 seconds with 30 workers. Run `.venv/bin/python -Bu verify.py frontier --jobs 24` after the core command to check this additional reduction and the [fixed sample](logs/progress/orbits.txt). These are measured times for different checks. They exclude discovery of the fixed certificates.
+
 The [previous server replay](logs/worldstream/core.txt) passed in **522.9 seconds** on an AMD EPYC 9355P with 20 workers. [The final list check](logs/worldstream/residual.txt) was run separately and is now part of `deletion`. These earlier timings include the census, fresh proposals for the broad graph sweeps and the terminal comparisons through the triangular and specified one-edge cases. They exclude the discovery cost of the fixed certificates. [Worldstream notes](SERVER.md) give the operational details.
 
 | Stage | Contents |
@@ -75,7 +81,7 @@ The [previous server replay](logs/worldstream/core.txt) passed in **522.9 second
 | `incidence` | [Two-region incidence sums](corona/README.md), conditional triangle prices and simultaneous matching checks. In `core` this stage includes the spectrum replay. |
 | `six` | [Additional local bounds](radial/additional/README.md), six-edge enumeration, word and triangle prices, fixed comparisons |
 
-The default `core` command checks the proved implications. `all` adds the optional `screen`, `local`, `methods`, `extra`, `pilot`, `extensions` and `bulk` stages, including older diagnostics. The original bulk matching numbers refer to a larger domain preceding the new restrictions. The two early reports and their replay logs are historical.
+The default `core` command checks the proved implications. `all` adds the optional `frontier`, `screen`, `local`, `methods`, `extra`, `pilot`, `extensions` and `bulk` stages, including older diagnostics. The original bulk matching numbers refer to a larger domain preceding the new restrictions. The two early reports and their replay logs are historical.
 
 The trust boundary includes the mathematical arguments, the supplied source, exact integer arithmetic with the stated range checks, Arb/FLINT rational and interval arithmetic, and the compiler and runtime. Graph sweeps use floating-point proposal generators followed by independent integer checks. Proposals can differ across platforms. The replay stops on an unexpected survivor. This occurred on the first Worldstream run for code 1563. Its fixed replacement now passes a separate integer check with surplus above 0.000202.
 
@@ -83,7 +89,7 @@ The trust boundary includes the mathematical arguments, the supplied source, exa
 
 The [original stratified pilot](logs/worldstream/hulls.txt) has been followed by a [complete degree-nine screening pass](logs/progress/sweep.txt) on all 96,443 parents that survived the first joint filter. It took 2,162 seconds with 22 workers, including proposal generation and integer verification. The [intersection](logs/progress/intersect.txt) with the other verified bounds leaves **64,364** parent codes at sizes one through five combined. This optional step depends on regenerated proposals and is separate from the core theorem. Use `verify.py screen --jobs 22` and `python spectrum/intersect.py` after the core checks.
 
-The original six-edge enumeration and the later price and relabeling calculations run in minutes on Worldstream. **The complete proof time remains unknown.** The smaller sizes still contain many assignments, and no completion estimate for the hard cases has been certified.
+The 64,364 count is from a separate test that did not use the subsequent matching enumeration. The later finite cover has 21,545 parents even without this optional screen. **The complete proof time remains unknown.** The smaller sizes still contain many assignments, and no completion estimate for the hard cases has been certified.
 
 For context, see [the earlier projects](references/README.md), [the first route](ROUTE-v2.md) and the [previous status](README-v2.md). The optional fitting tools use [additional dependencies](requirements-search.txt). Rebuilding the new PDF uses [paper/reduction.py](paper/reduction.py), [the paper dependencies](paper/requirements.txt) and DejaVu fonts in the Debian system paths.
 

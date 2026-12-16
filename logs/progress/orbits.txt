@@ -1,0 +1,8 @@
+Size 1 matching count 92126 mapped to 90628 representatives 0a277b2630a853024a91c3b2e275198b34528d76eb2bf3cee35f30ac59538939
+Size 2 matching count 735632 mapped to 688934 representatives 6349e5190678bef7e1eaf329104e814a39ecc451b3d92d466069463d797a8e75
+Size 3 matching count 1005412 mapped to 886821 representatives 84eeba409fe41bd0b4a4095a6c861f86c3f0a209b276723892e3f5818f2d8c72
+Size 4 matching count 444558 mapped to 333134 representatives 3079d59a4df4eefee7e5725133cc27929e1c53a1a1f372ea54fa2e243fab4db0
+Size 5 matching count 71346 mapped to 34541 representatives 831df33d9a8958f8b3a82d5aeae6c1f6c403b62926a84154dcc820fa42852a03
+2034058 representatives, before the separate sample.
+PASS. All 160 sampled representatives, minimum excess 6.9729279e-05
+Elapsed 14.03 seconds.

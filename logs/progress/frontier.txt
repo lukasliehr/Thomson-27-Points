@@ -1,0 +1,219 @@
+2 1 nodes 29278015 leaves 504803 outputs 78787
+Generated 21 78787 2.37 s.
+1 1 nodes 8096615 leaves 74045 outputs 24816
+Generated 11 24816 0.61 s.
+3 1 nodes 43800914 leaves 1106462 outputs 107546
+Generated 31 107546 3.77 s.
+2 0 nodes 776867 leaves 23944 outputs 3107
+Generated 20 3107 0.08 s.
+3 0 nodes 910475 leaves 35935 outputs 2796
+Generated 30 2796 0.1 s.
+1 2 nodes 54441139 leaves 424119 outputs 164566
+Generated 12 164566 4.1 s.
+1 0 nodes 288306 leaves 5593 outputs 1416
+Generated 10 1416 0.03 s.
+0 1 nodes 2355330 leaves 18358 outputs 2784
+Generated 01 2784 0.19 s.
+0 0 nodes 426015 leaves 8790 outputs 271
+Generated 00 271 0.04 s.
+0 2 nodes 24353335 leaves 164676 outputs 12767
+Generated 02 12767 1.95 s.
+0 3 nodes 99055670 leaves 534128 outputs 27108
+Generated 03 27108 8.09 s.
+1 3 nodes 190857137 leaves 1207743 outputs 506930
+Generated 13 506930 14.52 s.
+2 2 nodes 248243489 leaves 4081039 outputs 755285
+Generated 22 755285 19.81 s.
+PASS. All 13 parent profiles, 1688179 codes.
+00 271
+01 2784
+02 12767
+03 27108
+10 1416
+11 24816
+12 164566
+13 506930
+20 3107
+21 78787
+22 755285
+30 2796
+31 107546
+verified 334801 face leaves
+verified 375961 face leaves
+verified 399998 face leaves
+verified 404392 face leaves
+verified 418777 face leaves
+verified 431385 face leaves
+verified 417963 face leaves
+verified 430053 face leaves
+verified 281440 face leaves
+verified 212178 face leaves
+verified 211174 face leaves
+verified 285851 face leaves
+verified 281104 face leaves
+verified 424046 face leaves
+verified 446600 face leaves
+verified 789959 face leaves
+verified 445118 face leaves
+verified 512784 face leaves
+verified 548777 face leaves
+verified 700103 face leaves
+verified 648773 face leaves
+verified 809589 face leaves
+V03 type 0 curvature 43 leaves 26781 low -1.1991709470748901e-05
+V03 type 1 curvature 229 leaves 62431 low -2.9668211936950684e-05
+V03 type 0 curvature 45 leaves 34337 low -1.1976808309555054e-05
+V31 type 0 curvature 42 leaves 32907 low -1.1991709470748901e-05
+V12 type 0 curvature 43 leaves 34992 low -1.198798418045044e-05
+V21 type 0 curvature 42 leaves 39452 low -1.1999160051345825e-05
+V22 type 0 curvature 42 leaves 36721 low -1.1999160051345825e-05
+V12 type 0 curvature 42 leaves 38664 low -1.198798418045044e-05
+V13 type 0 curvature 43 leaves 41896 low -1.1991709470748901e-05
+V03 type 1 curvature 236 leaves 72386 low -2.9984861612319946e-05
+V13 type 0 curvature 44 leaves 35072 low -1.1999160051345825e-05
+V31 type 1 curvature 222 leaves 71567 low -2.9988586902618408e-05
+V21 type 1 curvature 220 leaves 76225 low -2.9910355806350708e-05
+V13 type 1 curvature 233 leaves 81319 low -2.99699604511261e-05
+V12 type 1 curvature 221 leaves 90853 low -2.9988586902618408e-05
+V12 type 1 curvature 213 leaves 85316 low -2.9984861612319946e-05
+V22 type 1 curvature 223 leaves 93325 low -2.9996037483215332e-05
+V21 type 0 curvature 42 leaves 32504 low -1.1999160051345825e-05
+V13 type 1 curvature 230 leaves 78948 low -2.9996037483215332e-05
+V03 type 0 curvature 43 leaves 30912 low -1.196935772895813e-05
+V22 type 0 curvature 43 leaves 32531 low -1.1999160051345825e-05
+V31 type 0 curvature 43 leaves 31642 low -1.198798418045044e-05
+V13 type 0 curvature 43 leaves 41469 low -1.1991709470748901e-05
+V12 type 0 curvature 44 leaves 45002 low -1.1999160051345825e-05
+V21 type 0 curvature 42 leaves 37821 low -1.1999160051345825e-05
+V21 type 1 curvature 226 leaves 76180 low -2.9996037483215332e-05
+V03 type 1 curvature 236 leaves 61006 low -2.995505928993225e-05
+V22 type 0 curvature 44 leaves 45124 low -1.1995434761047363e-05
+V22 type 1 curvature 233 leaves 72023 low -2.9984861612319946e-05
+V31 type 1 curvature 235 leaves 75329 low -2.9984861612319946e-05
+V02 type 0 curvature 42 leaves 32282 low -1.1965632438659668e-05
+V21 type 1 curvature 223 leaves 75632 low -2.9996037483215332e-05
+V13 type 1 curvature 224 leaves 83025 low -2.9984861612319946e-05
+V31 type 0 curvature 43 leaves 33139 low -1.1995434761047363e-05
+V03 type 0 curvature 43 leaves 32874 low -1.198798418045044e-05
+V12 type 1 curvature 228 leaves 102645 low -2.9984861612319946e-05
+V11 type 0 curvature 41 leaves 37557 low -1.1965632438659668e-05
+V20 type 0 curvature 43 leaves 32288 low -1.1980533599853516e-05
+V02 type 1 curvature 211 leaves 87753 low -2.9962509870529175e-05
+V22 type 1 curvature 239 leaves 101689 low -2.9999762773513794e-05
+V12 type 0 curvature 42 leaves 37721 low -1.1984258890151978e-05
+V31 type 1 curvature 236 leaves 60103 low -2.993643283843994e-05
+V03 type 1 curvature 225 leaves 82750 low -2.9988586902618408e-05
+V21 type 0 curvature 42 leaves 38776 low -1.1999160051345825e-05
+V20 type 1 curvature 232 leaves 58625 low -2.9999762773513794e-05
+V30 type 0 curvature 42 leaves 31734 low -1.1980533599853516e-05
+V11 type 1 curvature 213 leaves 83219 low -2.9999762773513794e-05
+V22 type 0 curvature 43 leaves 44783 low -1.1980533599853516e-05
+V31 type 0 curvature 42 leaves 38882 low -1.1980533599853516e-05
+V13 type 0 curvature 42 leaves 35546 low -1.1995434761047363e-05
+V30 type 1 curvature 227 leaves 54611 low -2.9988586902618408e-05
+V12 type 1 curvature 210 leaves 100766 low -2.9984861612319946e-05
+V22 type 0 curvature 42 leaves 38553 low -1.1991709470748901e-05
+V21 type 1 curvature 221 leaves 100864 low -2.9977411031723022e-05
+V31 type 0 curvature 42 leaves 38234 low -1.1980533599853516e-05
+V02 type 0 curvature 42 leaves 32382 low -1.1999160051345825e-05
+V03 type 0 curvature 43 leaves 24527 low -2.4918466806411743e-05
+V13 type 1 curvature 228 leaves 93881 low -2.9984861612319946e-05
+V31 type 1 curvature 210 leaves 113326 low -2.9996037483215332e-05
+V03 type 1 curvature 222 leaves 49050 low -6.499886512756348e-05
+V22 type 1 curvature 213 leaves 123759 low -2.9999762773513794e-05
+V11 type 0 curvature 43 leaves 42178 low -1.1995434761047363e-05
+V22 type 1 curvature 226 leaves 101034 low -2.99699604511261e-05
+V31 type 1 curvature 224 leaves 77883 low -2.9966235160827637e-05
+V02 type 1 curvature 220 leaves 107498 low -2.9999762773513794e-05
+V12 type 0 curvature 42 leaves 33882 low -1.1984258890151978e-05
+V30 type 0 curvature 43 leaves 22728 low -1.1980533599853516e-05
+V13 type 0 curvature 44 leaves 39194 low -1.1995434761047363e-05
+V21 type 0 curvature 42 leaves 40256 low -1.1991709470748901e-05
+V22 type 0 curvature 43 leaves 35769 low -1.1999160051345825e-05
+V02 type 0 curvature 42 leaves 28157 low -1.195073127746582e-05
+V31 type 0 curvature 41 leaves 27671 low -1.1999160051345825e-05
+V11 type 1 curvature 231 leaves 98339 low -2.9996037483215332e-05
+V30 type 1 curvature 239 leaves 48152 low -2.9977411031723022e-05
+V13 type 1 curvature 219 leaves 58178 low -2.9899179935455322e-05
+V22 type 1 curvature 225 leaves 65870 low -2.995133399963379e-05
+V03 type 0 curvature 43 leaves 27604 low -1.1965632438659668e-05
+V12 type 1 curvature 218 leaves 91970 low -2.9981136322021484e-05
+V21 type 1 curvature 222 leaves 81771 low -2.999231219291687e-05
+V31 type 1 curvature 223 leaves 59228 low -2.997368574142456e-05
+V02 type 1 curvature 235 leaves 115835 low -2.999231219291687e-05
+V11 type 0 curvature 43 leaves 33104 low -1.1999160051345825e-05
+V12 type 0 curvature 43 leaves 35835 low -1.1999160051345825e-05
+V02 type 0 curvature 39 leaves 25371 low -1.1935830116271973e-05
+V13 type 0 curvature 43 leaves 36154 low -1.1999160051345825e-05
+V03 type 1 curvature 241 leaves 92808 low -2.9977411031723022e-05
+V21 type 0 curvature 42 leaves 37308 low -1.1980533599853516e-05
+V31 type 0 curvature 42 leaves 32425 low -1.1991709470748901e-05
+V22 type 0 curvature 43 leaves 36694 low -1.1999160051345825e-05
+V02 type 1 curvature 186 leaves 42464 low -2.9999762773513794e-05
+V11 type 0 curvature 39 leaves 31722 low -1.1976808309555054e-05
+V11 type 1 curvature 241 leaves 136168 low -2.9999762773513794e-05
+V31 type 1 curvature 226 leaves 88470 low -2.9962509870529175e-05
+V12 type 0 curvature 39 leaves 33657 low -1.1999160051345825e-05
+V13 type 1 curvature 232 leaves 108421 low -2.9999762773513794e-05
+V21 type 1 curvature 237 leaves 100588 low -2.9996037483215332e-05
+V12 type 1 curvature 240 leaves 133811 low -2.9999762773513794e-05
+V22 type 1 curvature 246 leaves 111414 low -2.9988586902618408e-05
+V11 type 1 curvature 178 leaves 52157 low -2.9977411031723022e-05
+V20 type 0 curvature 39 leaves 21405 low -1.1984258890151978e-05
+V12 type 1 curvature 172 leaves 53425 low -2.999231219291687e-05
+V20 type 1 curvature 194 leaves 33787 low -2.999231219291687e-05
+V22 type 0 curvature 38 leaves 24396 low -1.1991709470748901e-05
+V21 type 0 curvature 39 leaves 36368 low -1.1999160051345825e-05
+V21 type 1 curvature 168 leaves 39706 low -2.995505928993225e-05
+V22 type 1 curvature 171 leaves 58321 low -2.9984861612319946e-05
+Size 1 matching count 654313 after word tests 482009
+Faces 1 Qx4bbb 482009 51 fresh 51 remaining 232675 time 0.33
+Faces 1 Qx5bbb 232675 50 fresh 50 remaining 230580 time 0.23
+Faces 1 D2top 230580 59 fresh 59 remaining 218252 time 0.27
+Faces 1 D1top 218252 58 fresh 58 remaining 201060 time 0.29
+Faces 1 B1all 201060 44 fresh 44 remaining 199819 time 0.27
+Faces 1 D2w 199819 64 fresh 64 remaining 199154 time 0.25
+Root price 1 199154 92576
+With face histogram 1 92126 14664
+Size 1 remaining 92126 parents 14664 digest 66ba0d8c0a8b049f11ca75d629efb903f5d489f93ae7eef21d6f62870f4dc6ab
+Size 2 matching count 30610315 after word tests 6188572
+Faces 2 Qx4bbb 6188572 231 fresh 180 remaining 1626762 time 3.44
+Faces 2 Qx5bbb 1626762 228 fresh 178 remaining 1585411 time 1.05
+Faces 2 D2top 1585411 412 fresh 354 remaining 1323554 time 1.28
+Faces 2 D1top 1323554 408 fresh 350 remaining 1109034 time 1.17
+Faces 2 B1all 1109034 148 fresh 104 remaining 1040405 time 0.8
+Faces 2 D2w 1040405 287 fresh 223 remaining 1028053 time 0.79
+Root price 2 1028053 735674
+With face histogram 2 735632 19864
+Size 2 remaining 735632 parents 19864 digest bb66a13b4075498ee9864e3c1455dd064385a8c0b2d302762fea55eef9829bb5
+Size 3 matching count 514648858 after word tests 17014091
+Faces 3 Qx4bbb 17014091 442 fresh 211 remaining 3036862 time 10.26
+Faces 3 Qx5bbb 3036862 430 fresh 203 remaining 2890931 time 2.2
+Faces 3 D2top 2890931 1240 fresh 841 remaining 1846886 time 2.94
+Faces 3 D1top 1846886 1188 fresh 795 remaining 1395292 time 2.44
+Faces 3 B1all 1395292 227 fresh 80 remaining 1230729 time 1.11
+Faces 3 D2w 1230729 621 fresh 338 remaining 1210152 time 1.22
+Root price 3 1210152 1005412
+With face histogram 3 1005412 9806
+Size 3 remaining 1005412 parents 9806 digest c196bb04e94d94ed610eb476ea2fed2c480eb49d891b3c10ae6e0461697405b0
+Size 4 matching count 3881807171 after word tests 11850006
+Faces 4 Qx4bbb 11850006 535 fresh 101 remaining 2004661 time 9.1
+Faces 4 Qx5bbb 2004661 487 fresh 83 remaining 1856882 time 2.07
+Faces 4 D2top 1856882 1668 fresh 558 remaining 774507 time 2.85
+Faces 4 D1top 774507 1348 fresh 363 remaining 552297 time 1.74
+Faces 4 B1all 552297 225 fresh 14 remaining 472711 time 0.82
+Faces 4 D2w 472711 661 fresh 130 remaining 462858 time 0.59
+Root price 4 462858 444558
+With face histogram 4 444558 3610
+Size 4 remaining 444558 parents 3610 digest 9e97ec72578062409a1dfaa6b28b024bfeac8c2b8130d4df0bbb08c43679c7b9
+Size 5 matching count 7588071986 after word tests 2061785
+Faces 5 Qx5bbb 2061785 478 fresh 7 remaining 487169 time 1.28
+Faces 5 D2top 487169 1125 fresh 12 remaining 109394 time 0.4
+Faces 5 D1top 109394 700 fresh 0 remaining 80441 time 0.09
+Faces 5 B1all 80441 174 fresh 0 remaining 72828 time 0.07
+Faces 5 D2w 72828 392 fresh 0 remaining 71441 time 0.06
+Root price 5 71441 71346
+With face histogram 5 71346 635
+Size 5 remaining 71346 parents 635 digest f3416fe691bffd40d38f77a4bdee08375ac1e1d6ea1ad7dce87c454e50cfc5b7
+All remaining sizes 2349074 matchings on 21545 parents.
+PASS. Enumerated 12015792643 matching leaves. Elapsed 185.98 seconds.

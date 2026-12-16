@@ -45,6 +45,8 @@ The first angular calculations give \(G<3.88\) on 161 and \(G<4.28\) on 434. The
 
 **9. Six quadrilaterals.** The [full matching proof](endgame/SIX.md) now uses every size-six bit of the last receipt. The 42,842 codes at this size permit an enumeration with 7,186,713,807 leaves. The same 22 tests using the actual cyclic words and then [24 more tables](wedge/BONUS.md) reduce this to 101,990 lists. Pricing the actual triples of angle coefficients on each face reduces this to 2,602 lists. Checked permutations yield 671 representatives. For each, the [integer interpolation](endgame/fixed.py) certifies strict excess by an independent harmonic polynomial and signed edge transfers. This excludes the last size-six case. With the same supplemental profile bounds the [remaining list](endgame/through-five.txt) has 264 rows. Thus every minimizer has at least 70 contacts and the stated alternative follows.
 
+**10. Further finite cover.** After the core theorem the [remaining matching pass](frontier/README.md) puts any counterexample among 2,349,074 matching assignments, represented up to verified relabelings by 2,034,058 cases. This uses all 46 word inequalities and actual marked-vertex and angular scores. The separate sample is not needed for this implication.
+
 ## What remains
 
 A proof that no case in branch 2 contains a stationary configuration of energy at most \(E(X)\) would establish the Thomson result for 27 points, including uniqueness. Proving the analogous statement just for global minimizers also suffices. The [optional screening pass](spectrum/README.md) checks whole families within this domain, and its remaining bits still require comparison. No extrapolation is used in the theorem.

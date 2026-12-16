@@ -1,11 +1,11 @@
-/* Interpolation for fixed six-deletion parents, one quadratic transfer per
+/* Interpolation for fixed parent faces, one quadratic transfer per
  * edge. */
 #include "shapes.cpp"
 extern "C" void price_fixed(const i64 *T, const i64 *V, const i64 *Y,
                             const i64 *p, const i64 *b, const i64 *moves,
                             const i64 *cases, int n, int w, int C, i64 tol,
                             i64 *out) {
-  assert(n == 50 && C > 0 && C < 10000 && tol > 0 && tol < S &&
+  assert(50 <= n && n <= 200 && C > 0 && C < 10000 && tol > 0 && tol < S &&
          (w == 0 || w == 1));
   for (int i = 0; i < 2 * (G + 1); i++) {
     auto g = p + stride * i;

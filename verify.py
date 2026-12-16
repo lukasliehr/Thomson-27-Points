@@ -147,6 +147,12 @@ def six():
     py("endgame/six.py", "--jobs", str(JOBS))
 
 
+def frontier():
+    with tempfile.TemporaryDirectory() as work:
+        py("frontier/verify.py", "--jobs", str(JOBS), "--keep", work)
+        py("frontier/orbits.py", work, "--jobs", str(JOBS))
+
+
 def screen():
     py("spectrum/sweep.py", "--jobs", str(JOBS))
 
@@ -201,6 +207,7 @@ if __name__ == "__main__":
             seven,
             incidence,
             six,
+            frontier,
             screen,
             pilot,
             extensions,
@@ -230,6 +237,7 @@ if __name__ == "__main__":
                 "pilot",
                 "extensions",
                 "screen",
+                "frontier",
             )
         ):
             t = time.monotonic()

@@ -121,7 +121,12 @@ def faces(code, ids):
         i += h + 1
     assert len(adj) == 27 and len(code) == i == 177
     E = [(i, j) for i, a in enumerate(adj) for j in sorted(a) if i < j]
-    assert len(E) == 75 and len(set(ids)) == 6 and min(ids) >= 0 and max(ids) < 75
+    assert (
+        len(E) == 75
+        and 1 <= len(set(ids)) == len(ids) <= 6
+        and min(ids) >= 0
+        and max(ids) < 75
+    )
     F = []
     seen = [0] * 75
     for i, j in E:
@@ -144,11 +149,22 @@ def faces(code, ids):
             )
             for e in edges:
                 seen[e] += 1
-    assert len(F) == 50 and min(seen) == max(seen) == 2 and sum(x[0] for x in F) == 12
+    assert (
+        len(F) == 50
+        and min(seen) == max(seen) == 2
+        and sum(x[0] for x in F) == 2 * len(ids)
+    )
     return np.array(F, np.int64)
 
 
 def price(lib, code, ids, J, tol=(15, 35)):
+    z, t = price_faces(lib, faces(code, ids), J, tol)
+    return z + sum(t)
+
+
+def price_faces(lib, F, J, tol):
+    assert F.dtype == np.int64 and F.flags.c_contiguous and F.shape == (len(F), 7)
+    assert 50 <= len(F) <= 200 and np.all((F[:, 0] == 0) | (F[:, 0] == 1))
     h = J["H"]
     d = len(h) - 1
     assert 1 < d <= 36 and min(h[1:]) >= 0
@@ -212,8 +228,7 @@ def price(lib, code, ids, J, tol=(15, 35)):
         break
     else:
         raise ArithmeticError("long curvature")
-    F = faces(code, ids)
-    out = np.full(50, 2**61, np.int64)
+    out = np.full(len(F), 2**61, np.int64)
     for w in [0, 1]:
         C = ceil(
             bound
@@ -224,7 +239,7 @@ def price(lib, code, ids, J, tol=(15, 35)):
         )
         mat = grid(J, w, prices)
         ptr = [x.ctypes.data for x in (*tables(), mat, b, moves, F)]
-        lib.price_fixed(*ptr, 50, w, C, S * tol[w] // 10**6, out.ctypes.data)
+        lib.price_fixed(*ptr, len(F), w, C, S * tol[w] // 10**6, out.ctypes.data)
     assert np.all(np.abs(out) < 1000 * S)
     z0 = 2 * 351 * h[0] - 27 * sum(h[1:]) - 2 * A * 287302616 // 10**6
-    return z0 + sum(int(r) * A // S for r in out) + lower(2 * arb.pi() * sum(J["b"]))
+    return z0 + lower(2 * arb.pi() * sum(J["b"])), [int(r) * A // S for r in out]
