@@ -157,10 +157,15 @@ def screen():
     py("spectrum/sweep.py", "--jobs", str(JOBS))
 
 
-def extensions():
+def distinguished():
     py("deletion/critical.py", str(JOBS))
     py("multiple/pair.py")
     py("multiple/cover.py", "--jobs", str(min(JOBS, 6)))
+
+
+def extensions():
+    if stage == "extensions":
+        distinguished()
     py("budget/reduced.py", str(JOBS))
     py("rigidity/audit.py")
 
@@ -210,6 +215,7 @@ if __name__ == "__main__":
             frontier,
             screen,
             pilot,
+            distinguished,
             extensions,
             methods,
             extra,
@@ -236,6 +242,7 @@ if __name__ == "__main__":
                 "bulk",
                 "pilot",
                 "extensions",
+                "distinguished",
                 "screen",
                 "frontier",
             )

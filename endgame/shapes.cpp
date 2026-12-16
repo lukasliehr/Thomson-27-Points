@@ -23,12 +23,18 @@ struct Local : Bound {
     }
     return z;
   }
+  // Every split needs just 19 new samples. The eight endpoints were
+  // already computed by the caller. Each child receives its own eight
+  // entries, in binary index order along the three axes.
   void box(int a, int b, int c, int n) {
-    i64 m = INT64_MAX;
-    for (int i : {0, n})
-      for (int j : {0, n})
-        for (int k : {0, n})
-          m = min(m, at(a + i, b + j, c + k));
+    i64 corners[8];
+    for (int q = 0; q < 8; q++)
+      corners[q] =
+          at(a + n * (q >> 2), b + n * ((q >> 1) & 1), c + n * (q & 1));
+    visit_cell(a, b, c, n, corners);
+  }
+  void visit_cell(int a, int b, int c, int n, const i64 *corners) {
+    i64 m = *min_element(corners, corners + 8);
     record = min(record, m);
     i64 loss =
         ceiling(wide(M2) * ((3 - w) * 319 * 319 + w * 186 * 186) * n * n * S,
@@ -38,10 +44,24 @@ struct Local : Bound {
       leaves++;
       return;
     }
-    for (int i : {0, n / 2})
-      for (int j : {0, n / 2})
-        for (int k : {0, n / 2})
-          box(a + i, b + j, c + k, n / 2);
+    int h = n / 2;
+    i64 grid[3][3][3];
+    for (int i = 0; i < 3; i++)
+      for (int j = 0; j < 3; j++)
+        for (int k = 0; k < 3; k++) {
+          if ((i | j | k) & 1)
+            grid[i][j][k] = at(a + i * h, b + j * h, c + k * h);
+          else
+            grid[i][j][k] = corners[4 * (i / 2) + 2 * (j / 2) + k / 2];
+        }
+    for (int i = 0; i < 2; i++)
+      for (int j = 0; j < 2; j++)
+        for (int k = 0; k < 2; k++) {
+          i64 child[8];
+          for (int q = 0; q < 8; q++)
+            child[q] = grid[i + (q >> 2)][j + ((q >> 1) & 1)][k + (q & 1)];
+          visit_cell(a + i * h, b + j * h, c + k * h, h, child);
+        }
   }
   i64 run(const int8_t *tag) {
     w = tag[0];

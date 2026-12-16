@@ -8,9 +8,8 @@ from flint import fmpq as Q
 import sys
 
 sys.path.insert(0, str(BASE / "shell"))
-from intervals import proof, certify_box, SCALE
-from math import floor, ceil
-from flint import fmpq_mpoly_ctx
+from intervals import proof, SCALE
+from polyprice import price_polynomial
 from candidate import sub, dot
 from flint import arb
 
@@ -40,42 +39,6 @@ PRICES = [
     8894,
     10000,
 ]
-
-
-def price_polynomial(inputs, r, gamma, domain, n, eps, index, co):
-    # A variable debit replaces the constant debit of shell/intervals.py.
-    low = arb(".9") / r - 1
-    high = arb(Q(9, 10) + Q(186, 1000) * index / 32) / r - 1
-    maxy = 2 * arb(domain) ** 2 / r**2
-    ss = round(float(r * r) * 10**11)
-    require(abs(10**11 * r * r - ss) < 1)
-    sr = Q(floor(float(r) * 10**10) - 1, 10**10)
-    require(0 < arb(sr) < r)
-    umin = Q(floor(float(low) * 10**7) - 1, 10**7)
-    umax = Q(ceil(float(high) * 10**7) + 1, 10**7)
-    vmax = Q(ceil(float(maxy) * 10**7) + 1, 10**7)
-    require(
-        0 < arb(umin) < low
-        and high < arb(umax)
-        and arb(vmax) > maxy
-        and vmax >= umax**2
-    )
-    require((sr**2 * (1 + umin) ** 2 - Q(81, 100)) / Q(246, 1000) > -Q(1, 100))
-    require(all(v >= 0 for v in co) and co[0] > co[1] / 100)
-    u, _ = fmpq_mpoly_ctx.get(("u", "w")).gens()
-    x = (sr**2 * (1 + u) ** 2 - Q(81, 100)) / Q(246, 1000)
-    price = eps * sr * sum(c * x ** (i + 1) for i, c in enumerate(co))
-    certify_box(
-        tuple(map(int, inputs)),
-        Q(ss - 1, 10**11),
-        Q(ss + 1, 10**11),
-        gamma,
-        umin,
-        umax,
-        vmax,
-        n,
-        price,
-    )
 
 
 def stationary_prices():
@@ -330,7 +293,16 @@ def run(lib, certs, mask, plan, ps):
             require(cost < 0)
             print("PASS mask 113 with the quadratic price.", flush=True)
             return True
-        return False
+        require(mask == 14 and active == {3, 167, 198})
+        require(
+            upper_by_edge[3] <= 22
+            and upper_by_edge[167] <= 19
+            and upper_by_edge[198] <= 19
+        )
+        from layercheck import check_angular
+
+        check_angular(lib)
+        return True
     require(prior < Q(19984, 10000))
     return True
 
@@ -348,6 +320,10 @@ def main(selected, workers):
 
     check_geometry()
     stationary_prices()
+    if not selected or 14 in selected:
+        import subprocess
+
+        subprocess.run([sys.executable, "-B", HERE / "allow.py"], check=True)
     ps, prior = actions()
     plan = {
         int(i): s for i, s in json.loads((HERE / "orders.json").read_text()).items()
@@ -392,8 +368,9 @@ def main(selected, workers):
             len(remaining),
         )
         print("Outstanding masks", sorted(remaining))
-        require(len(touched - remaining) == 195 and len(remaining) == 10)
-        require(len(all_masks - remaining) == 947)
+        require(len(touched - remaining) == 205 and not remaining)
+        require(len(all_masks - remaining) == 957)
+        print("PASS all 957 masks within the ten-edge orbit.")
 
 
 if __name__ == "__main__":

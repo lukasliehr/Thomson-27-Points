@@ -6,18 +6,18 @@ Fix a **triangulation of the hull boundary** equal to [catalogue row 161](../gra
 \]
 No other deleted edges are allowed here. The ten positions are exactly the distinguished set of the [stationary comparison](../shell/README.md) under the verified permutation. No triangular face contains two. Each bit in the integer mask denotes one of the ten positions, starting with the low bit.
 
-**Result.** For a global minimizer, 947 of the 957 labeled masks of sizes 2 through 7 are excluded, conditional on the checks below. [The earlier calculation](../deletion/critical.py) excludes 752 of them. The 195 new complete exclusions leave just the orbit of mask 14, with ten elements. These are counts of deletion assignments to a specified parent. They are not counts of distinct contact graphs.
+**Result.** For a global minimizer, all 957 labeled masks of sizes 2 through 7 are excluded, conditional on the checks below. [The earlier calculation](../deletion/critical.py) excludes 752 of them. Another 195 exclusions first left the ten images of mask 14. The [sharper geometric and stationary estimates](layers/README.md) exclude all ten. The [full replay](layers/full.log) counts assignments to the specified parent. Distinct assignments may describe equivalent contact graphs.
 
 | Number deleted | Labeled assignments | Excluded |
 |---:|---:|---:|
 | 2 | 45 | 45 |
-| 3 | 120 | 110 |
+| 3 | 120 | 120 |
 | 4 | 210 | 210 |
 | 5 | 252 | 252 |
 | 6 | 210 | 210 |
 | 7 | 120 | 120 |
 
-In the mask-14 labeling the three long chords have indices 3, 167 and 198. Index 3 is shorter than 1.027875. The other two are shorter than 1.0104375. With \(G\) the [same squared Gram error](../rigidity/README.md) as in the comparison to 161, a remaining minimizer satisfies
+At the intermediate stage in the mask-14 labeling the three long chords have indices 3, 167 and 198. Index 3 is shorter than 1.027875. The other two are shorter than 1.0104375. With \(G\) the [same squared Gram error](../rigidity/README.md) as in the comparison to 161, a remaining minimizer satisfies
 \[
  1.9984029296875<G<2.3889 .
 \]
@@ -25,7 +25,7 @@ It also satisfies both strict price conditions below. With \(x(p)=(p^2-0.81)/0.2
 \[
  \sum_{p\text{ long}}\big(0.106x(p)+0.482x(p)^2+0.412x(p)^3\big)>1.
 \]
-The other condition uses the 22 interval prices in [cover.py](cover.py). For each long chord \(p\) choose the smallest \(j\) such that \(p\le 0.90+0.186j/32\). The sum of the corresponding entries of \(\texttt{PRICES}\) must exceed 10000. These restrictions do not assert existence of such a configuration.
+The other condition uses the 22 interval prices in [cover.py](cover.py). For each long chord \(p\) choose the smallest \(j\) such that \(p\le 0.90+0.186j/32\). The sum of the corresponding entries of \(\texttt{PRICES}\) must exceed 10000. The [last comparison](layers/README.md) raises the necessary cubic sum to 1.073. A pair of new angle inequalities then proves strict excess on the entire remaining region.
 
 ## Replay
 
@@ -37,7 +37,7 @@ OPENBLAS_NUM_THREADS=1 .venv/bin/python -Bu multiple/pair.py
 .venv/bin/python -Bu multiple/cover.py --jobs 4
 ```
 
-The last command defaults to one worker. Adding one or more mask numbers restricts the tests to those representatives and skips the final global count. Use assertions and the Linux toolchain of the main package. No optimization is needed for replay.
+The final command includes the new tests in [allow.py](allow.py) and [layercheck.py](layercheck.py) and defaults to one worker. Adding one or more mask numbers restricts the tests to those representatives and skips the final global count. Use assertions and the Linux toolchain of the main package. No optimization is needed for replay.
 
 ## A quadratic charge on a long hull edge
 
@@ -105,7 +105,7 @@ Mask 6 has two long edges and both chords are below grid index 21, namely 1.0220
 
 ## Coverage and provenance
 
-[orders.json](orders.json) specifies the successful direct tests, the outer chord exclusions and the order of the Gram bounds. [data.npz](data.npz) stores the integer harmonic matrices, angle multipliers, transfers, centers and metadata. Two sets of rank matrices are shared with [tri.npz](../rigidity/tri.npz) and [sc16.npz](../rigidity/data/sc16.npz). The last price test and the marked mask-6 test use keys `top1` and `last6_0`. The rank and stationary arguments use a consistent labeling for each branch. If a permutation is used to put the high chord in the tested slot, one can apply the entire preceding chain in that labeling. No symmetry of the rival configuration is required.
+[orders.json](orders.json) specifies the successful direct tests, the outer chord exclusions and the order of the Gram bounds. [data.npz](data.npz) stores the integer harmonic matrices, angle multipliers, transfers, centers and metadata. Two sets of rank matrices are shared with [tri.npz](../rigidity/tri.npz) and [sc16.npz](../rigidity/data/sc16.npz). The mask-113 price test and the marked mask-6 test use keys `top1` and `last6_0`. The rank and stationary arguments use a consistent labeling for each branch. If a permutation is used to put the high chord in the tested slot, one can apply the entire preceding chain in that labeling. No symmetry of the rival configuration is required.
 
 The verifier checks the supplied parent automorphisms and their actions on the ten bits. It recomputes every shortened adjacency matrix, validates which chord windows are covered, checks that the old and new representatives cover all 957 assignments, and counts each assignment once. The proof of the old certificates is the separate first command above. The new checks use exact integer, rational and Arb interval operations as in the parent programs.
 

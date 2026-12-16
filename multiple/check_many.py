@@ -116,11 +116,11 @@ def scalars(G, labels, coef, d, pieces):
     return Q(out, B * UNIT)
 
 
-def charge(labels, fl, coef, C, cc, weights):
-    # For long edge p, add w*(p^2-.81)*(p^2-q^2-r^2-.0045)
+def charge(labels, fl, coef, C, cc, weights, allowance=Q(45, 10000)):
+    # For long edge p, add w*(p^2-.81)*(p^2-q^2-r^2-allowance).
     delta = Q(0)
     a = Q(595, 1000)
-    b = 1 + Q(45, 20000)
+    b = 1 + allowance / 2
     for j, (_, es, _) in enumerate(fl):
         for l, e in enumerate(es):
             if labels[e] != -2:

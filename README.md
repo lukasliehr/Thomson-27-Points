@@ -95,7 +95,7 @@ For context, see [the earlier projects](references/README.md), [the first route]
 
 ## Optional additional exclusions
 
-The [restricted matching computation](budget/README.md) prices all 173,054,293,288 labeled choices of two through seven deleted edges across the 271 hulls of degrees five and six. It excluded 111,784,054,800 on Worldstream. In a [special orbit of graph 161](multiple/README.md), an independent angular and rank comparison now closes 947 of 957 labeled masks with two to seven deleted edges, leaving ten images of one three-edge case. The counts overlap the pilot and must not be added. Run `.venv/bin/python -B verify.py extensions --jobs 12` for these calculations and the rank algebra audit.
+The [restricted matching computation](budget/README.md) prices all 173,054,293,288 labeled choices of two through seven deleted edges across the 271 hulls of degrees five and six. It excluded 111,784,054,800 on Worldstream. In a [special orbit of graph 161](multiple/README.md), an independent angular and rank comparison now closes all 957 labeled masks with two to seven deleted edges. [The final ten](multiple/layers/README.md) require a sharper geometric allowance and overlapping displacement ranges. The counts overlap the pilot and must not be added. Run `.venv/bin/python -B verify.py extensions --jobs 12` for these calculations and the rank algebra audit.
 
 ## Standalone check archive
 
