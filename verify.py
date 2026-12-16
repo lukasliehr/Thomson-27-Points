@@ -1,4 +1,4 @@
-"""Replay the proved implications only. This is not a global-optimality checker."""
+"""Replay the 27-charge comparisons. Use cap for the full chain of implications."""
 
 import argparse
 import os
@@ -157,6 +157,11 @@ def families():
     py("frontier/certify.py", "--indexed", "--jobs", str(JOBS))
 
 
+def finish():
+    py("finish/standard.py", "--jobs", str(JOBS))
+    py("finish/coverage.py", "--jobs", str(JOBS))
+
+
 def screen():
     py("spectrum/sweep.py", "--jobs", str(JOBS))
 
@@ -221,6 +226,7 @@ if __name__ == "__main__":
             pilot,
             distinguished,
             families,
+            finish,
             extensions,
             methods,
             extra,
@@ -230,7 +236,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "stage",
-        choices=["core", "reduction", "all", *checks],
+        choices=["cap", "core", "reduction", "all", *checks],
         nargs="?",
         default="core",
     )
@@ -241,7 +247,7 @@ if __name__ == "__main__":
     start = time.monotonic()
     for name, fn in checks.items():
         if stage in [name, "all"] or (
-            stage in ["core", "reduction"]
+            stage in ["core", "reduction", "cap"]
             and name
             not in (
                 "local",
@@ -253,9 +259,10 @@ if __name__ == "__main__":
                 "screen",
             )
             and (
-                stage == "reduction"
+                stage in ("reduction", "cap")
                 or name not in ("families", "distinguished", "frontier")
             )
+            and (name != "finish" or stage == "cap")
         ):
             t = time.monotonic()
             fn()
@@ -265,7 +272,11 @@ if __name__ == "__main__":
         print(
             "PASS  Triangular H, and one quadrilateral when H or a hull triangulation has all degrees 5 and 6."
         )
-    if stage in ("all", "reduction"):
+    if stage in ("all", "cap"):
+        print(
+            "PASS. Every global minimizer of the 27-charge Coulomb energy is congruent to the verified configuration, up to relabeling."
+        )
+    elif stage == "reduction":
         print(
             "PASS. Every distinct minimizer is confined to the 10,409 indexed representatives."
         )

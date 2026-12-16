@@ -162,7 +162,7 @@ def price(lib, code, ids, J, tol=(15, 35)):
     return z + sum(t)
 
 
-def price_faces(lib, F, J, tol):
+def price_faces(lib, F, J, tol, *, labeled=None, windows=None, split=0):
     assert F.dtype == np.int64 and F.flags.c_contiguous and F.shape == (len(F), 7)
     assert 50 <= len(F) <= 200 and np.all((F[:, 0] == 0) | (F[:, 0] == 1))
     h = J["H"]
@@ -182,21 +182,32 @@ def price_faces(lib, F, J, tol):
     assert 0 <= k <= Q(3, 100)
     aa, bb, cc, dd = [Q(a, A) for a in J["long"]]
     assert bb >= 0 and dd >= 0
-    H = legs(h) / A
-    for credit in [0, k * (τ - R**2), aa - bb * R**2, cc - dd * R**2]:
-        positive(1 - R * (H + credit), v, Q(2))
-    for bound in (12, 20, 40):
-        try:
-            positive((bound + H.derivative().derivative()) * R**3 - 2, u, z)
-        except AssertionError:
-            continue
-        break
+    if labeled is not None:
+        z0, bound, edge_values = labeled
+        assert type(z0) is int and type(bound) is int and 0 < bound < 1000
+        assert (
+            edge_values.shape == (75, 2 * G + 2)
+            and edge_values.dtype == np.int64
+            and edge_values.flags.c_contiguous
+        )
+        prices = np.zeros(2 * G + 2, np.int64)
     else:
-        raise ArithmeticError("residual curvature")
-    q = [A] + [-a for a in h]
-    loss = sum(min(0, t) for t in q)
-    L = (fmpz_mat([q]) * base(d)).tolist()[0]
-    prices = [(int(r) + loss) // (A * (P // S)) for r in L]
+        z0 = 2 * 351 * h[0] - 27 * sum(h[1:]) - 2 * A * 287302616 // 10**6
+        H = legs(h) / A
+        for credit in [0, k * (τ - R**2), aa - bb * R**2, cc - dd * R**2]:
+            positive(1 - R * (H + credit), v, Q(2))
+        for bound in (12, 20, 40):
+            try:
+                positive((bound + H.derivative().derivative()) * R**3 - 2, u, z)
+            except AssertionError:
+                continue
+            break
+        else:
+            raise ArithmeticError("residual curvature")
+        q = [A] + [-a for a in h]
+        loss = sum(min(0, t) for t in q)
+        L = (fmpz_mat([q]) * base(d)).tolist()[0]
+        prices = [(int(r) + loss) // (A * (P // S)) for r in L]
     beta = [-Q(t, A) for t in J["b"]]
     assert 0 <= min(beta) <= max(beta) <= 5
     b = np.array(J["b"], np.int64)
@@ -229,6 +240,19 @@ def price_faces(lib, F, J, tol):
     else:
         raise ArithmeticError("long curvature")
     out = np.full(len(F), 2**61, np.int64)
+    box = None
+    extra = np.full((len(F), 3), 2**60, np.int64)
+    if windows is not None:
+        assert np.shape(windows) == (75, 2)
+        box = np.ascontiguousarray(windows, dtype=np.int64)
+        assert (
+            np.all(box[:, 0] >= 0)
+            and np.all(box[:, 1] <= G)
+            and np.all(box[:, 0] < box[:, 1])
+        )
+    assert type(split) is int and 0 <= split < G
+    if box is not None or split:
+        assert labeled is not None
     for w in [0, 1]:
         C = ceil(
             bound
@@ -239,7 +263,30 @@ def price_faces(lib, F, J, tol):
         )
         mat = grid(J, w, prices)
         ptr = [x.ctypes.data for x in (*tables(), mat, b, moves, F)]
-        lib.price_fixed(*ptr, len(F), w, C, S * tol[w] // 10**6, out.ctypes.data)
+        if labeled is None:
+            lib.price_fixed(*ptr, len(F), w, C, S * tol[w] // 10**6, out.ctypes.data)
+        else:
+            lib.price_labeled.argtypes = lib.price_fixed.argtypes + [
+                ctypes.c_void_p,
+                ctypes.c_void_p,
+                ctypes.c_int,
+                ctypes.c_void_p,
+            ]
+            lib.price_labeled.restype = None
+            lib.price_labeled(
+                *ptr,
+                len(F),
+                w,
+                C,
+                S * tol[w] // 10**6,
+                out.ctypes.data,
+                edge_values.ctypes.data,
+                None if box is None else box.ctypes.data,
+                split,
+                extra.ctypes.data,
+            )
     assert np.all(np.abs(out) < 1000 * S)
-    z0 = 2 * 351 * h[0] - 27 * sum(h[1:]) - 2 * A * 287302616 // 10**6
-    return z0 + lower(2 * arb.pi() * sum(J["b"])), [int(r) * A // S for r in out]
+    result = z0 + lower(2 * arb.pi() * sum(J["b"])), [int(r) * A // S for r in out]
+    if split:
+        return *result, extra
+    return result

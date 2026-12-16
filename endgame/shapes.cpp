@@ -2,6 +2,7 @@
 #include "../wedge/traverse.cpp"
 #include <omp.h>
 struct Local : Bound {
+  int low[3]{0, 0, 0}, high[3]{2 * G + 2, 2 * G + 2, 2 * G + 2};
   i64 slope[3];
   i64 values[3][2 * G + 2];
   i64 record = INT64_MAX;
@@ -34,12 +35,20 @@ struct Local : Bound {
     visit_cell(a, b, c, n, corners);
   }
   void visit_cell(int a, int b, int c, int n, const i64 *corners) {
+    // Discard only intervals with no interior overlap. The full
+    // requested closed box is covered by the remaining closed cells.
+    if (a + n <= low[0] || a >= high[0] || b + n <= low[1] || b >= high[1] ||
+        c + n <= low[2] || c >= high[2])
+      return;
+    bool inside = a >= low[0] && a + n <= high[0] && b >= low[1] &&
+                  b + n <= high[1] && c >= low[2] && c + n <= high[2];
     i64 m = *min_element(corners, corners + 8);
-    record = min(record, m);
+    if (inside)
+      record = min(record, m);
     i64 loss =
         ceiling(wide(M2) * ((3 - w) * 319 * 319 + w * 186 * 186) * n * n * S,
                 8000000LL * G * G);
-    if (n == 1 || m - loss >= record - tol) {
+    if (n == 1 || (inside && m - loss >= record - tol)) {
       least = min(least, m - loss);
       leaves++;
       return;

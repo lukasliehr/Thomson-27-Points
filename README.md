@@ -4,6 +4,10 @@
 
 [Previous research note](output/pdf/Thomson-27-v3.pdf) · [Theorem and proof dependencies](PROOF.md) · [Route to the remaining comparison](ROUTE.md) · [Six-quadrilateral proof](endgame/SIX.md) · [New graph reduction](spectrum/README.md) · [10,409 representatives](frontier/residual.txt)
 
+## Final comparison files
+
+The [last individual comparisons](finish/README.md) are included for replay. To check the entire chain from the initial geometry through every terminal matrix window run **.venv/bin/python -Bu verify.py cap --jobs 24** after installing the dependencies below. A successful run must reach the final global statement. The preceding reduction stage alone stops at 10,409 representatives.
+
 ## Main results
 
 For 27 unit vectors put \(E(Y)=\sum_{i<j}|y_i-y_j|^{-1}\). The reference \(X\) is the exact stationary \(D_{5h}\) configuration of [candidate.py](local/candidate.py), with energy \(287.30261503303916309\ldots\). Join every chord at most 0.90 to make the contact graph \(H\). Let \(T\) be any triangulated hull boundary. No symmetry of a putative minimizer is assumed.
