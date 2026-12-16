@@ -153,6 +153,10 @@ def frontier():
         py("frontier/orbits.py", work, "--jobs", str(JOBS))
 
 
+def families():
+    py("frontier/certify.py", "--indexed", "--jobs", str(JOBS))
+
+
 def screen():
     py("spectrum/sweep.py", "--jobs", str(JOBS))
 
@@ -216,6 +220,7 @@ if __name__ == "__main__":
             screen,
             pilot,
             distinguished,
+            families,
             extensions,
             methods,
             extra,
@@ -224,7 +229,10 @@ if __name__ == "__main__":
     }
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "stage", choices=["core", "all", *checks], nargs="?", default="core"
+        "stage",
+        choices=["core", "reduction", "all", *checks],
+        nargs="?",
+        default="core",
     )
     parser.add_argument("--jobs", type=int, default=10)
     args = parser.parse_args()
@@ -233,7 +241,7 @@ if __name__ == "__main__":
     start = time.monotonic()
     for name, fn in checks.items():
         if stage in [name, "all"] or (
-            stage == "core"
+            stage in ["core", "reduction"]
             and name
             not in (
                 "local",
@@ -242,9 +250,11 @@ if __name__ == "__main__":
                 "bulk",
                 "pilot",
                 "extensions",
-                "distinguished",
                 "screen",
-                "frontier",
+            )
+            and (
+                stage == "reduction"
+                or name not in ("families", "distinguished", "frontier")
             )
         ):
             t = time.monotonic()
@@ -255,4 +265,9 @@ if __name__ == "__main__":
         print(
             "PASS  Triangular H, and one quadrilateral when H or a hull triangulation has all degrees 5 and 6."
         )
-    print("The one- through five-quadrilateral cases are not fully settled.")
+    if stage in ("all", "reduction"):
+        print(
+            "PASS. Every distinct minimizer is confined to the 10,409 indexed representatives."
+        )
+    else:
+        print("This command alone does not establish global optimality.")

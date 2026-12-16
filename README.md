@@ -1,8 +1,8 @@
 # The Thomson problem for 27 charges
 
-**Worldstream revision, 16 December 2026. Global optimality is open.** The computer-assisted comparisons now close the entire triangular contact case. A different minimizer must have quadrilaterals, between one and five. No pentagonal contact face can occur.
+**Worldstream revision, 16 December 2026. Global optimality is open.** The computer-assisted comparisons now close the entire triangular contact case. Any different minimizer must have two through five quadrilaterals. Its hull must be one of ten triangulations, all with degrees five and six. No pentagonal contact face can occur.
 
-[Previous research note](output/pdf/Thomson-27-v3.pdf) · [Theorem and proof dependencies](PROOF.md) · [Route to the remaining comparison](ROUTE.md) · [Six-quadrilateral proof](endgame/SIX.md) · [New graph reduction](spectrum/README.md) · [Remaining profiles](endgame/through-five.txt)
+[Previous research note](output/pdf/Thomson-27-v3.pdf) · [Theorem and proof dependencies](PROOF.md) · [Route to the remaining comparison](ROUTE.md) · [Six-quadrilateral proof](endgame/SIX.md) · [New graph reduction](spectrum/README.md) · [10,409 representatives](frontier/residual.txt)
 
 ## Main results
 
@@ -11,34 +11,34 @@ For 27 unit vectors put \(E(Y)=\sum_{i<j}|y_i-y_j|^{-1}\). The reference \(X\) i
 | Hypothesis on a global minimizer | Proved conclusion |
 |---|---|
 | \(H\) triangular, arbitrary degree profile | \(Y=X\) up to relabeling and orthogonal transformations. The [291,310-code cover](families/README.md) reduces to row 161. [Rank localization](rigidity/README.md) and [the stationary comparison](shell/README.md) settle that row. |
+| Exactly one quadrilateral, arbitrary degrees | [Impossible for all parent and contact profiles](frontier/SHARED.md). |
 | Exactly one quadrilateral in \(H\), otherwise triangles, all **contact** degrees 5 or 6 | Impossible. All 8,107 codes are excluded, including the last [code 434](quadrangle/README.md). |
 | Exactly one quadrilateral in \(H\), otherwise triangles, all **hull triangulation** degrees 5 or 6 | Impossible. [All 20,325 parent and deletion choices](deletion/README.md) are covered. |
 | Six quadrilaterals, arbitrary degrees | Impossible. The [full matching sweep](logs/progress/six.txt) and [671 fixed scalar comparisons](logs/progress/terminal.txt) exclude every case. |
 | Seven quadrilaterals, arbitrary degrees | Impossible. [Cyclic words](wedge/README.md) reduce to two profiles and [44,546,092 matchings](endgame/README.md) are excluded. |
 | A pentagonal contact face, independently of the rest of the map | [Impossible](narrow/README.md). Larger faces were already excluded. |
 
-For a different minimizer one must therefore have
-
-* \(70\le |E(H)|\le74\), and every nontriangle of \(H\) is a quadrilateral. The [long edges](narrow/README.md) form a matching of size 1 through 5 in the dual of \(T\).
-* Every vertex of \(T\) has degree 4 through 7. At most three have degree four, at most three have degree seven and at most **four in total** have one of those two degrees. [The hull-degree tests](valence/README.md) initially leave 13 possible pairs of counts. The [incidence calculation](corona/README.md) reduces this to 11 and proves there are at most two vertices of degree seven.
-* The [new geometry](geometry3/README.md) bounds nonedge chords strictly above 1.190 for zero common contacts, 0.980 for one, and 0.905 for two adjacent common contacts.
-* [The remaining list](endgame/through-five.txt) contains 264 joint count profiles and 51 distinct contact count profiles. Each line is \(n_3,n_4,n_5,n_6,n_7,q,p,a,b\), with contact degree counts, quadrilaterals, pentagons and hull counts at degrees four and seven. These are necessary conditions. Neither geometric realizability nor existence of a counterexample is asserted.
-
 ## Current finite cover
 
-[An exhaustive matching pass](frontier/README.md) tests all five remaining sizes. Of 12,015,792,643 eligible leaves, 2,349,074 survive the first word, triangle and marked-vertex comparisons. They lie on 21,545 parent codes and reduce by explicitly checked permutations to **2,034,058 representatives**. All 160 sampled representatives passed the fixed scalar test. Global optimality remains open until the rest are covered. [The precise remaining lists](frontier/README.md) are included for further work.
+[The checked family reduction](frontier/SHARED.md) leaves 10,409 representatives on ten hull codes. Each is a triangulation with twelve degree-five and fifteen degree-six vertices, with between two and five edges labeled long. The [remaining list](frontier/residual.txt) specifies each mask explicitly in the [271-row catalogue](graph/h6.txt). No symmetry assumption on the unknown configuration is used.
+
+| Number of quadrilaterals | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|
+| Remaining representatives | 672 | 3,099 | 4,440 | 2,198 |
+
+The [exhaustive matching pass](frontier/README.md) considered 12,015,792,643 eligible leaves and retained 2,349,074 matchings on 21,545 parent codes. [Shared scalar inequalities](logs/progress/families.txt) exclude 2,301,746 more. The 47,328 assignments left give 10,447 representatives by permutation. Removing 38 covered by [the separate orbit proof](multiple/README.md) gives the list above.
 
 ## The six-quadrilateral calculation
 
 The [six-quadrilateral proof](endgame/SIX.md) prices a matching using the cyclic order of faces at each vertex. Out of 7,186,713,807 tested matchings, 3,175,946 survive the first inequalities. Those have only 2,809 distinct multisets of cyclic words. Further prices and a direct comparison on the actual triangular faces leave 2,602 matchings. Permutations reduce them to 671 representatives. A scalar harmonic polynomial, an angle coefficient at every vertex and a signed quadratic on every edge then settle each representative. The smallest checked surplus over 287.302616 exceeds 0.000004.
 
-## Further reduction on Worldstream
+## Earlier stages of the reduction
 
 [Marking a hull vertex](radial/README.md) and distinguishing its neighbors from all other vertices proves that **every point has at least four contacts**. In the remaining branch a long hull edge cannot end at a degree-four vertex or face a degree-seven vertex across a triangle. With at least four quadrilaterals every contact degree is at most six.
 
 A [new bound on the degree triples of triangular faces](spectrum/README.md) prices all long-edge placements simultaneously. Combining it with the local bounds reduces 1,688,179 hull codes to **96,443** without enumerating the matchings. The [checked run](logs/progress/spectra-final.txt) took 69.3 seconds including a fresh census. This is a necessary-condition filter. The remaining matchings still need to be settled.
 
-The [cyclic-word inequalities](wedge/README.md) incorporate both neighbors of each face in a vertex link. The [seven-quadrilateral calculation](logs/progress/seven.txt) checks all 271 parents in the last hull-degree class and excludes all remaining matchings in **39.8 seconds** including the interval tests. Retaining separate role counts inside and outside each link then gives the [incidence cover](logs/progress/corona.txt). After the size-six proof and the [supplemental prices](wedge/BONUS.md), the following bounds remain. Each parent may occur at several sizes.
+The [cyclic-word inequalities](wedge/README.md) incorporate both neighbors of each face in a vertex link. The [seven-quadrilateral calculation](logs/progress/seven.txt) checks all 271 parents in the last hull-degree class and excludes all remaining matchings in **39.8 seconds** including the interval tests. Retaining separate role counts inside and outside each link then gives the [incidence cover](logs/progress/corona.txt). After the size-six proof and the [supplemental prices](wedge/BONUS.md), the following intermediate bounds are used as input to the matching enumeration. Each parent may occur at several sizes.
 
 | Quadrilaterals | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -61,8 +61,10 @@ cd Thomson-27-Points
 sha256sum --quiet -c SHA256SUMS
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -B verify.py core --jobs 20
+.venv/bin/python -B verify.py reduction --jobs 24
 ```
+
+The `reduction` command combines the core, the full frontier, the distinguished orbit and the family checks. The `core` stage by itself proves the 70-contact bound and reduces to one through five quadrilaterals. The final stage rules out the one-quadrilateral cases.
 
 The [combined core replay](logs/progress/core-v4.txt) passed in **738.3 seconds** with 24 workers, including the complete six- and seven-quadrilateral exclusions. The [subsequent matching pass](logs/progress/frontier.txt) took 185.98 seconds with 30 workers. Run `.venv/bin/python -Bu verify.py frontier --jobs 24` after the core command to check this additional reduction and the [fixed sample](logs/progress/orbits.txt). These are measured times for different checks. They exclude discovery of the fixed certificates.
 
@@ -81,7 +83,7 @@ The [previous server replay](logs/worldstream/core.txt) passed in **522.9 second
 | `incidence` | [Two-region incidence sums](corona/README.md), conditional triangle prices and simultaneous matching checks. In `core` this stage includes the spectrum replay. |
 | `six` | [Additional local bounds](radial/additional/README.md), six-edge enumeration, word and triangle prices, fixed comparisons |
 
-The default `core` command checks the proved implications. `all` adds the optional `frontier`, `screen`, `local`, `methods`, `extra`, `pilot`, `extensions` and `bulk` stages, including older diagnostics. The original bulk matching numbers refer to a larger domain preceding the new restrictions. The two early reports and their replay logs are historical.
+The default `core` command stops after size six. `all` adds the optional `frontier`, `screen`, `local`, `methods`, `extra`, `pilot`, `extensions` and `bulk` stages, including older diagnostics. The original bulk matching numbers refer to a larger domain preceding the new restrictions. The two early reports and their replay logs are historical.
 
 The trust boundary includes the mathematical arguments, the supplied source, exact integer arithmetic with the stated range checks, Arb/FLINT rational and interval arithmetic, and the compiler and runtime. Graph sweeps use floating-point proposal generators followed by independent integer checks. Proposals can differ across platforms. The replay stops on an unexpected survivor. This occurred on the first Worldstream run for code 1563. Its fixed replacement now passes a separate integer check with surplus above 0.000202.
 
@@ -89,7 +91,7 @@ The trust boundary includes the mathematical arguments, the supplied source, exa
 
 The [original stratified pilot](logs/worldstream/hulls.txt) has been followed by a [complete degree-nine screening pass](logs/progress/sweep.txt) on all 96,443 parents that survived the first joint filter. It took 2,162 seconds with 22 workers, including proposal generation and integer verification. The [intersection](logs/progress/intersect.txt) with the other verified bounds leaves **64,364** parent codes at sizes one through five combined. This optional step depends on regenerated proposals and is separate from the core theorem. Use `verify.py screen --jobs 22` and `python spectrum/intersect.py` after the core checks.
 
-The 64,364 count is from a separate test that did not use the subsequent matching enumeration. The later finite cover has 21,545 parents even without this optional screen. **The complete proof time remains unknown.** The smaller sizes still contain many assignments, and no completion estimate for the hard cases has been certified.
+The 64,364 count is from a separate test that did not use the subsequent matching enumeration. The subsequent word and marked-vertex tests reach 21,545 parents, followed by the reduction to ten without this optional screen. **The complete proof time remains unknown.** The smaller sizes still contain many assignments, and no completion estimate for the hard cases has been certified.
 
 For context, see [the earlier projects](references/README.md), [the first route](ROUTE-v2.md) and the [previous status](README-v2.md). The optional fitting tools use [additional dependencies](requirements-search.txt). Rebuilding the new PDF uses [paper/reduction.py](paper/reduction.py), [the paper dependencies](paper/requirements.txt) and DejaVu fonts in the Debian system paths.
 
