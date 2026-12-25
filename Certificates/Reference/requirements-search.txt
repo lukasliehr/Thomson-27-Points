@@ -1,5 +1,0 @@
--r requirements.txt
-scipy==1.18.1
-clarabel==0.11.1
-cvxpy==1.9.4
-networkx==3.7

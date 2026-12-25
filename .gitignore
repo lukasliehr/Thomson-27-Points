@@ -1,18 +1,21 @@
-.venv/
+# Lean build output and downloaded dependencies
+.lake/
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local files
 __pycache__/
 *.pyc
-.ruff_cache/
-tmp/
-global/regenerated/
-zonal/regenerated/
-graph/scratch/
+.DS_Store
 
-.tools/
-*.zip
-logs/epyc/
-
-# Scratch output of the reference programs
-Certificates/Reference/global/regenerated/
-Certificates/Reference/zonal/regenerated/
-Certificates/Reference/graph/scratch/
-Certificates/Reference/logs/epyc/
+# The data modules of the certificates are unpacked from Certificates/**/*.lean.xz into
+# LeanCode/T27 by Certificates/unpack.py. The file LeanCode/T27/.gitignore lists them.

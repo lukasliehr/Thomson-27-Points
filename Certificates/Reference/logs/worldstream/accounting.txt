@@ -1,5 +1,0 @@
-Samples, all counts, then by q [5071, 3098, 4543, 4471, 4361, 4176, 3889, 3521, 3098]
-Extrapolated wall hours 4.165893541666667
-Extrapolated child CPU hours 53.79721670138889
-Projected parent count requiring more tests 288326.7525
-These are estimates only. No unsampled parent is excluded by this calculation.

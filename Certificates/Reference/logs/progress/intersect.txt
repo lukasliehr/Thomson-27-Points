@@ -1,6 +1,0 @@
-Individually charged and incidence-screened codes, then per size
-70414 8473 20245 34057 48925 64048 31040 0
-Further intersection with the size-six residual
-64364 8473 20245 34057 48925 64048 45 0
-Cases of sizes one through five alone
-64364 8473 20245 34057 48925 64048 0 0

@@ -1,7 +1,0 @@
-Index pairs 13594 already by singlequad 6731
-stage0 n 8192 excluded 5701 left 2491 time 6.567 fit 6.45 check 0.095 cpu 88.719
-stage0 n 13594 excluded 9998 left 3596 time 9.23 fit 9.038 check 0.158 cpu 124.305
-stage1 n 3596 excluded 2781 left 815 time 7.68 fit 7.622 check 0.051 cpu 104.376
-stage2 n 815 excluded 487 left 328 time 8.233 fit 8.166 check 0.063 cpu 108.881
-stage3 n 328 excluded 40 left 288 time 12.673 fit 12.611 check 0.058 cpu 166.013
-Remaining 288 elapsed 50.1
